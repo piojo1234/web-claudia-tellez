@@ -1,0 +1,149 @@
+{
+  "name": "Dra. Claudia Téllez · SEO + GEO Semanal Automático (GitHub → Hostinger)",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "weeks",
+              "triggerAtDay": [1],
+              "triggerAtHour": 8,
+              "triggerAtMinute": 0
+            }
+          ]
+        }
+      },
+      "id": "schedule-lunes",
+      "name": "Cada Lunes 8:00 AM",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [220, 300]
+    },
+    {
+      "parameters": {
+        "jsCode": "const calendario = [\n  {\n    semana: 1,\n    slug: 'lipoescultura-hd-vs-lipoabdominoplastia-bogota',\n    mercado: 'Colombia + Houston',\n    idioma: 'es-CO',\n    titulo: 'Lipoescultura 360° HD vs. Lipoabdominoplastia: cuál necesitas según tu piel y pared abdominal',\n    keywords: 'lipoescultura HD Bogotá, lipoabdominoplastia Bogotá, liposucción 360 Colombia',\n    tipo: 'Cirugía Corporal'\n  },\n  {\n    semana: 2,\n    slug: 'plastic-surgery-bogota-from-houston-recovery-guide',\n    mercado: 'Houston, TX (EE. UU.)',\n    idioma: 'en-US',\n    titulo: 'Plastic Surgery in Bogotá from Houston: 10–15 Day Certified Clinic Recovery Guide',\n    keywords: 'liposuction 360 Bogota from Houston, tummy tuck Colombia safe clinic',\n    tipo: 'Cirugía Corporal'\n  },\n  {\n    semana: 3,\n    slug: 'aumento-de-pecho-y-mastopexia-colombia-desde-espana',\n    mercado: 'España',\n    idioma: 'es-ES',\n    titulo: 'Aumento de pecho y mastopexia en Bogotá para pacientes de España: criterios clínicos',\n    keywords: 'aumento de pecho en Colombia desde España, mastopexia segura Bogotá',\n    tipo: 'Cirugía Mamaria'\n  },\n  {\n    semana: 4,\n    slug: 'deep-plane-facelift-y-blefaroplastia-rejuvenecimiento-natural',\n    mercado: 'Colombia + España + Houston',\n    idioma: 'es-CO',\n    titulo: 'Deep Plane Facelift y Blefaroplastia: rejuvenecimiento facial sin perder tu expresión',\n    keywords: 'deep plane facelift Bogotá, blefaroplastia Bogotá, lifting facial',\n    tipo: 'Cirugía Facial'\n  },\n  {\n    semana: 5,\n    slug: 'recuperacion-postoperatoria-drenajes-ultrasonido-camara-hiperbarica',\n    mercado: 'Todos',\n    idioma: 'es-CO',\n    titulo: 'Recuperación postoperatoria integral: drenajes, ultrasonido y cámara hiperbárica',\n    keywords: 'postoperatorio lipoescultura Bogotá, drenaje linfático cirugía plástica',\n    tipo: 'Postoperatorio'\n  },\n  {\n    semana: 6,\n    slug: 'criterios-clinica-certificada-cirugia-plastica-colombia',\n    mercado: 'Houston + España + Colombia',\n    idioma: 'es-CO',\n    titulo: '7 criterios médicos para elegir clínica quirúrgica certificada antes de operarte en Colombia',\n    keywords: 'clínica certificada cirugía plástica Bogotá, seguridad cirugía estética Colombia',\n    tipo: 'Autoridad Clínica'\n  },\n  {\n    semana: 7,\n    slug: 'bioestimuladores-acido-hialuronico-toxina-botulinica-diferencias',\n    mercado: 'Bogotá (Colombia)',\n    idioma: 'es-CO',\n    titulo: 'Bioestimuladores, Ácido Hialurónico y Toxina Botulínica: qué resuelve cada uno',\n    keywords: 'armonización facial Bogotá, bioestimuladores de colágeno Bogotá',\n    tipo: 'Medicina Estética'\n  }\n];\n\nconst now = new Date();\nconst startOfYear = new Date(now.getFullYear(), 0, 1);\nconst weekNum = Math.ceil((((now - startOfYear) / 86400000) + startOfYear.getDay() + 1) / 7);\nconst item = calendario[weekNum % calendario.length];\n\nreturn [{ json: item }];"
+      },
+      "id": "calendario-editorial",
+      "name": "Seleccionar Tema de la Semana",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [460, 300]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "key",
+              "value": "PEGA_AQUI_TU_GEMINI_API_KEY"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ contents: [{ parts: [{ text: `Eres el Director de Contenidos Médicos y GEO de la clínica de la Dra. Claudia Téllez (Centro de Rejuvenecimiento Integral & Bienestar, Av. Cra 19 # 108-45, Usaquén, Bogotá). Genera un documento HTML5 completo, listo para publicar en /articulos/${$json.slug}.html.\\n\\nDATOS OBLIGATORIOS:\\n- Título: ${$json.titulo}\\n- Mercado: ${$json.mercado} | Idioma HTML: ${$json.idioma}\\n- Keywords: ${$json.keywords}\\n- Estética visual obligatoria: fondo #FAF8F4, arena #F1EBE1, texto #424B54, titulares #1F2A36, acentos #8C6D3F y #B89A6A, tipografías Google Fonts 'Cormorant Garamond' + 'Jost' (peso 400).\\n- SEO + GEO: incluye <link rel=canonical href='https://draclaudiatellez.com/articulos/${$json.slug}.html'>, párrafo Answer-First de 50 palabras al inicio, sección de indicaciones, recuperación (7-21 días cirugía, 10-15 días estadía en Bogotá para Houston/España), JSON-LD MedicalProcedure + FAQPage válido, y botón CTA a WhatsApp Wompi: https://wa.me/573166908934 (Valoración Cirugía $100.000 COP / Inyectables $50.000 COP abonables).\\n- REGLAS MÉDICAS: las cirugías se realizan exclusivamente en clínica quirúrgica certificada en Bogotá; NO inventes precios totales ni garantices resultados; NO publiques números de registro REPS.\\n\\nDevuelve ÚNICAMENTE el código HTML completo empezando con <!DOCTYPE html>.` }] }] }) }}",
+        "options": {}
+      },
+      "id": "gemini-redactor",
+      "name": "Generar Artículo HTML (Gemini)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [720, 300]
+    },
+    {
+      "parameters": {
+        "jsCode": "const tema = $('Seleccionar Tema de la Semana').first().json;\nconst raw = $input.first().json;\nlet html = raw?.candidates?.[0]?.content?.parts?.[0]?.text || '';\nhtml = html.replace(/^```html\\s*/i, '').replace(/```\\s*$/, '').trim();\nif (!html.startsWith('<!DOCTYPE html')) {\n  throw new Error('La respuesta de IA no devolvió HTML válido');\n}\nconst base64Content = Buffer.from(html, 'utf8').toString('base64');\nreturn [{\n  json: {\n    slug: tema.slug,\n    titulo: tema.titulo,\n    path: `articulos/${tema.slug}.html`,\n    commitMessage: `Publica artículo SEO+GEO semanal: ${tema.slug}`,\n    contentBase64: base64Content\n  }\n}];"
+      },
+      "id": "preparar-github",
+      "name": "Preparar Archivo HTML para GitHub",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [980, 300]
+    },
+    {
+      "parameters": {
+        "method": "PUT",
+        "url": "=https://api.github.com/repos/piojo1234/web-claudia-tellez/contents/{{ $json.path }}",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Authorization",
+              "value": "Bearer PEGA_AQUI_TU_GITHUB_TOKEN"
+            },
+            {
+              "name": "Accept",
+              "value": "application/vnd.github+json"
+            },
+            {
+              "name": "User-Agent",
+              "value": "n8n-claudia-tellez-bot"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ message: $json.commitMessage, content: $json.contentBase64, branch: 'main' }) }}",
+        "options": {}
+      },
+      "id": "publicar-github",
+      "name": "Publicar en GitHub (Auto-Deploy Hostinger)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [1240, 300]
+    }
+  ],
+  "connections": {
+    "Cada Lunes 8:00 AM": {
+      "main": [
+        [
+          {
+            "node": "Seleccionar Tema de la Semana",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Seleccionar Tema de la Semana": {
+      "main": [
+        [
+          {
+            "node": "Generar Artículo HTML (Gemini)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Generar Artículo HTML (Gemini)": {
+      "main": [
+        [
+          {
+            "node": "Preparar Archivo HTML para GitHub",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Preparar Archivo HTML para GitHub": {
+      "main": [
+        [
+          {
+            "node": "Publicar en GitHub (Auto-Deploy Hostinger)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  }
+}
