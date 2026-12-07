@@ -53,6 +53,10 @@ h1 em,h2 em{font-style:italic;color:var(--copper)}
 .h-lg{font-size:clamp(1.85rem,4vw,2.7rem)}
 .lead{font-size:1.08rem;max-width:62ch;margin:14px 0 0}
 .grid-3{display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));margin-top:34px}
+.hero-grid{display:grid;gap:clamp(28px,5vw,56px);align-items:center}
+@media(min-width:860px){.hero-grid{grid-template-columns:1.15fr .85fr}}
+.hero-photo{border-radius:var(--r-lg);overflow:hidden;border:1px solid var(--line);box-shadow:0 16px 40px rgba(31,42,54,.12);max-width:420px;margin-inline:auto;width:100%}
+.hero-photo img{width:100%;height:auto;display:block;object-fit:cover}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-lg);padding:26px;box-shadow:0 4px 20px rgba(31,42,54,.06)}
 .badge{display:inline-block;font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--sage-dark);background:var(--sage-light);padding:4px 12px;border-radius:var(--r-pill);font-weight:600;margin-bottom:10px}
 .footer{background:var(--cacao-dark);color:#E9DFD0;padding:48px 0 28px;font-size:.86rem}
@@ -76,7 +80,7 @@ h1 em,h2 em{font-style:italic;color:var(--copper)}
       <img src="../logo-claudia-tellez-horizontal-copper.webp" onerror="this.onerror=null;this.src='../logo-claudia-tellez-horizontal-copper.png'" alt="Dr. Claudia Téllez">
     </a>
     <div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap">
-      <a href="../servicios.html" class="btn btn--ghost" style="padding:10px 18px;font-size:.74rem">Procedures &amp; Rates</a>
+      <a href="../index.html#casos" class="btn btn--ghost" style="padding:10px 18px;font-size:.74rem">Real Cases</a>
       <a href="https://wa.me/573166908934?text=Hello%20Dr.%20Claudia%20Tellez%20team%2C%20I%20am%20writing%20from%20Houston%2C%20TX%20and%20would%20like%20to%20schedule%20a%20virtual%20surgical%20evaluation%20(%24100.000%20COP%20%2F%20creditable).%20Please%20send%20the%20Wompi%20payment%20link." target="_blank" rel="noopener" class="btn btn--primary" style="padding:10px 18px;font-size:.74rem">Book Virtual Evaluation</a>
     </div>
   </div>
@@ -85,13 +89,20 @@ h1 em,h2 em{font-style:italic;color:var(--copper)}
 <main>
   <section class="section">
     <div class="wrap">
-      <p class="eyebrow">Houston, Texas · International Patients</p>
-      <h1 class="h-xl">Plastic Surgery in Bogotá with <em>clinical rigor</em></h1>
-      <p class="lead">Designed for patients traveling from Houston, TX seeking natural body contouring, breast surgery, and facial rejuvenation in a certified surgical clinic in Bogotá, Colombia—with structured recovery and bilingual coordination.</p>
+      <div class="hero-grid">
+        <div>
+          <p class="eyebrow">Houston, Texas · International Patients</p>
+          <h1 class="h-xl">Plastic Surgery in Bogotá with <em>clinical rigor</em></h1>
+          <p class="lead">Designed for patients traveling from Houston, TX seeking natural body contouring, breast surgery, and facial rejuvenation in a certified surgical clinic in Bogotá, Colombia—with structured recovery and bilingual coordination.</p>
 
-      <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:26px">
-        <a href="https://wa.me/573166908934?text=Hello%2C%20I%20am%20in%20Houston%2C%20TX%20and%20want%20to%20book%20a%20Virtual%20Surgical%20Consultation%20(%24100.000%20COP%20creditable%20to%20surgery).%20Please%20send%20the%20Wompi%20payment%20link." target="_blank" rel="noopener" class="btn btn--primary">Request Wompi Payment Link (WhatsApp)</a>
-        <a href="../servicios.html" class="btn btn--ghost">View Procedure Catalog</a>
+          <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:26px">
+            <a href="https://wa.me/573166908934?text=Hello%2C%20I%20am%20in%20Houston%2C%20TX%20and%20want%20to%20book%20a%20Virtual%20Surgical%20Consultation%20(%24100.000%20COP%20creditable%20to%20surgery).%20Please%20send%20the%20Wompi%20payment%20link." target="_blank" rel="noopener" class="btn btn--primary">Request Wompi Payment Link (WhatsApp)</a>
+            <a href="../index.html#casos" class="btn btn--ghost">View Before &amp; After Cases</a>
+          </div>
+        </div>
+        <div class="hero-photo">
+          <img src="../claudia-tellez.jpeg" alt="Dr. Claudia Téllez, Plastic and Aesthetic Surgeon in Bogotá" width="853" height="1280">
+        </div>
       </div>
 
       <div class="grid-3">

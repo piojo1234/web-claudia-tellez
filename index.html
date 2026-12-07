@@ -897,7 +897,7 @@ p{margin:0 0 1em;color:var(--body)}
 
       <div class="btn-row">
         <a href="#diagnostico" class="btn btn--primary">Solicitar valoración médica</a>
-        <a href="servicios.html" class="btn btn--ghost">Ver procedimientos</a>
+        <a href="#casos" class="btn btn--ghost">Ver casos reales</a>
       </div>
     </div>
 
@@ -1253,7 +1253,7 @@ p{margin:0 0 1em;color:var(--body)}
       <p id="procProtocol" style="font-size:.88rem;background:var(--bg-alt);border-left:3px solid var(--copper);padding:12px 14px;border-radius:4px;margin-bottom:20px"></p>
       <div style="display:flex;flex-wrap:wrap;gap:10px">
         <a id="procWaBtn" href="#" target="_blank" rel="noopener" class="btn btn--primary" style="flex:1">Pagar valoración con Wompi vía WhatsApp</a>
-        <a href="servicios.html" class="btn btn--ghost">Ver tarifas de referencia</a>
+        <a id="procCasesBtn" href="#casos" class="btn btn--ghost">Ver casos reales</a>
       </div>
     </div>
   </div>
@@ -2068,6 +2068,8 @@ window.addEventListener('scroll', function(){
     setTimeout(function(){ procModal.hidden = true; }, 260);
   }
   if(procClose) procClose.addEventListener('click', closeProcModal);
+  var procCasesBtn = document.getElementById('procCasesBtn');
+  if(procCasesBtn) procCasesBtn.addEventListener('click', closeProcModal);
   if(procModal) procModal.addEventListener('click', function(e){ if(e.target === procModal) closeProcModal(); });
   document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && procModal && procModal.classList.contains('is-active')) closeProcModal(); });
 
