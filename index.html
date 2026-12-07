@@ -39,7 +39,11 @@
 <meta name="author" content="Dra. Claudia Téllez">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <!-- TODO: cambia el dominio definitivo en canonical, og:url y en el JSON-LD -->
-<link rel="canonical" href="https://www.draclaudiatellez.com/">
+<link rel="canonical" href="https://draclaudiatellez.com/">
+<link rel="alternate" hreflang="es-CO" href="https://draclaudiatellez.com/">
+<link rel="alternate" hreflang="en-US" href="https://draclaudiatellez.com/us/">
+<link rel="alternate" hreflang="es-ES" href="https://draclaudiatellez.com/es/">
+<link rel="alternate" hreflang="x-default" href="https://draclaudiatellez.com/">
 <meta name="geo.region" content="CO-DC">
 <meta name="geo.placename" content="Bogotá">
 
@@ -818,6 +822,11 @@ p{margin:0 0 1em;color:var(--body)}
       <span>🕑 Lun a Vie 9:00 a.m. – 5:00 p.m. · Sáb 9:00 a.m. – 1:00 p.m.</span>
     </div>
     <div class="topbar__social">
+      <span style="display:inline-flex;gap:8px;align-items:center;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:#D5CBB8">
+        <a href="index.html" style="color:var(--rose);font-weight:600">CO</a> ·
+        <a href="us/index.html">Houston (US)</a> ·
+        <a href="es/index.html">España</a>
+      </span>
       <a href="https://wa.me/573166908934?text=Hola%2C%20vengo%20de%20la%20p%C3%A1gina%20web%20y%20quiero%20informaci%C3%B3n" target="_blank" rel="noopener" aria-label="Escribir a WhatsApp de la Dra. Claudia Téllez">+57 316 690 8934</a>
       <a href="https://www.instagram.com/doctoraclaudiatellez/" target="_blank" rel="noopener" class="topbar__ig" aria-label="Instagram @doctoraclaudiatellez">
         <svg class="ig-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
@@ -927,8 +936,8 @@ p{margin:0 0 1em;color:var(--body)}
   <div class="wrap">
     <div class="center reveal">
       <p class="eyebrow">Nuestros servicios</p>
-      <h2 class="h-lg">Siete módulos, un solo plan para ti</h2>
-      <p class="lead">Cada tratamiento se elige después de una valoración médica completa. No trabajamos con paquetes cerrados: trabajamos con objetivos.</p>
+      <h2 class="h-lg">Especialidades quirúrgicas y medicina estética</h2>
+      <p class="lead">Separamos claramente nuestra línea de <strong>Cirugía Plástica y Reconstructiva</strong> (en clínica quirúrgica certificada en Bogotá) de los tratamientos complementarios de medicina estética, láser y bienestar. Selecciona cualquier procedimiento para abrir su ficha clínica.</p>
     </div>
 
     <div class="svc__tabs" role="tablist" aria-label="Categorías de servicios" id="svcTabs"></div>
@@ -1196,7 +1205,7 @@ p{margin:0 0 1em;color:var(--body)}
 
       <div class="btn-row" style="margin-top:32px">
         <a class="btn btn--wa" href="https://wa.me/573166908934?text=Hola%2C%20quiero%20agendar%20una%20valoraci%C3%B3n%20con%20la%20Dra.%20Claudia%20T%C3%A9llez" target="_blank" rel="noopener">Escribir por WhatsApp</a>
-        <a class="btn btn--ghost" href="#diagnostico">Hacer el diagnóstico</a>
+        <a class="btn btn--ghost" href="#diagnostico">Solicitar valoración</a>
       </div>
     </div>
 
@@ -1210,6 +1219,45 @@ p{margin:0 0 1em;color:var(--body)}
 </section>
 
 </main>
+
+<!-- ==================== MODAL FICHA DE PROCEDIMIENTO ==================== -->
+<div class="legal-modal-backdrop" id="procModal" role="dialog" aria-modal="true" aria-labelledby="procModalTitle" hidden>
+  <div class="legal-modal-dialog" style="max-width:640px">
+    <div class="legal-modal-header">
+      <div>
+        <span class="legal-modal-badge" id="procModalTier">Ficha de Procedimiento</span>
+        <h3 id="procModalTitle">Procedimiento</h3>
+      </div>
+      <button type="button" class="legal-modal-close" id="procModalClose" aria-label="Cerrar ficha">&times;</button>
+    </div>
+    <div class="legal-modal-body">
+      <p id="procModalDesc" style="font-size:1rem;color:var(--ink);margin-bottom:18px"></p>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin-bottom:20px">
+        <div style="background:var(--bg);border:1px solid var(--line);border-radius:var(--r-sm);padding:12px">
+          <span style="display:block;font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)">Anestesia</span>
+          <strong id="procAnestesia" style="font-size:.88rem;color:var(--ink)">—</strong>
+        </div>
+        <div style="background:var(--bg);border:1px solid var(--line);border-radius:var(--r-sm);padding:12px">
+          <span style="display:block;font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)">Incapacidad</span>
+          <strong id="procIncap" style="font-size:.88rem;color:var(--ink)">—</strong>
+        </div>
+        <div style="background:var(--bg);border:1px solid var(--line);border-radius:var(--r-sm);padding:12px">
+          <span style="display:block;font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)">Estadía Bogotá</span>
+          <strong id="procEstadia" style="font-size:.88rem;color:var(--ink)">—</strong>
+        </div>
+        <div style="background:var(--bg);border:1px solid var(--line);border-radius:var(--r-sm);padding:12px">
+          <span style="display:block;font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)">Valoración abonable</span>
+          <strong id="procValCost" style="font-size:.88rem;color:var(--copper)">—</strong>
+        </div>
+      </div>
+      <p id="procProtocol" style="font-size:.88rem;background:var(--bg-alt);border-left:3px solid var(--copper);padding:12px 14px;border-radius:4px;margin-bottom:20px"></p>
+      <div style="display:flex;flex-wrap:wrap;gap:10px">
+        <a id="procWaBtn" href="#" target="_blank" rel="noopener" class="btn btn--primary" style="flex:1">Pagar valoración con Wompi vía WhatsApp</a>
+        <a href="servicios.html" class="btn btn--ghost">Ver tarifas de referencia</a>
+      </div>
+    </div>
+  </div>
+</div>
 
 <!-- ==================== FOOTER ==================== -->
 <footer class="footer">
@@ -1959,11 +2007,14 @@ window.addEventListener('scroll', function(){
     p.setAttribute('aria-labelledby','tab-' + m.id);
     if(i !== 0) p.hidden = true;
 
+    var isCirugia = (m.id === 'cirugia-facial' || m.id === 'cirugia-corporal');
+    var tierLabel = isCirugia ? 'Nivel 1 · Cirugía Plástica (Clínica certificada)' : 'Nivel 2 · Medicina Estética y Bienestar';
+
     var cards = m.items.map(function(it){
       return '<article class="svc__card">'
         + '<h4>' + it.n + '</h4>'
         + '<p>' + it.d + '</p>'
-        + '<a href="#diagnostico" data-svc="' + it.n.replace(/"/g,'') + '">Consultar &rarr;</a>'
+        + '<a href="#procModal" data-svc="' + it.n.replace(/"/g,'') + '" data-desc="' + it.d.replace(/"/g,'') + '" data-mod="' + m.tab.replace(/"/g,'') + '" data-cir="' + (isCirugia ? '1' : '0') + '">Ver ficha clínica &rarr;</a>'
         + '</article>';
     }).join('');
 
@@ -1976,9 +2027,10 @@ window.addEventListener('scroll', function(){
     p.innerHTML =
       '<div class="svc__intro">'
       +   '<div class="' + figuraClase + '">' + figuraHtml + '</div>'
+      +   '<span style="display:inline-block;font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:var(--sage-dark);background:var(--sage-light);padding:4px 10px;border-radius:var(--r-pill);font-weight:600;margin-bottom:10px">' + tierLabel + '</span>'
       +   '<h3 class="h-md" style="margin-bottom:12px">' + m.titulo + '</h3>'
       +   '<p class="lead" style="font-size:.98rem">' + m.intro + '</p>'
-      +   '<a href="#diagnostico" class="btn btn--primary" style="margin-top:10px">Consultar este módulo</a>'
+      +   '<a href="#diagnostico" class="btn btn--primary" style="margin-top:10px">Agendar valoración</a>'
       + '</div>'
       + '<div class="svc__list">' + cards + '</div>';
     panelsBox.appendChild(p);
@@ -2007,10 +2059,47 @@ window.addEventListener('scroll', function(){
     tabs[n].focus(); activar(tabs[n].id.replace('tab-',''));
   });
 
-  /* si hace clic en "Consultar" desde una tarjeta, precargamos el quiz */
+  /* Ficha de procedimiento al hacer clic en una tarjeta */
+  var procModal = document.getElementById('procModal');
+  var procClose = document.getElementById('procModalClose');
+  function closeProcModal(){
+    if(!procModal) return;
+    procModal.classList.remove('is-active');
+    setTimeout(function(){ procModal.hidden = true; }, 260);
+  }
+  if(procClose) procClose.addEventListener('click', closeProcModal);
+  if(procModal) procModal.addEventListener('click', function(e){ if(e.target === procModal) closeProcModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && procModal && procModal.classList.contains('is-active')) closeProcModal(); });
+
   panelsBox.addEventListener('click', function(e){
     var a = e.target.closest('a[data-svc]');
-    if(a){ window.__servicioInteres = a.getAttribute('data-svc'); trackEvent('click_servicio',{servicio:a.getAttribute('data-svc')}); }
+    if(!a) return;
+    e.preventDefault();
+    var svc = a.getAttribute('data-svc');
+    var desc = a.getAttribute('data-desc') || '';
+    var mod = a.getAttribute('data-mod') || '';
+    var isCir = a.getAttribute('data-cir') === '1';
+    window.__servicioInteres = svc;
+    trackEvent('view_procedure_sheet', {servicio: svc, categoria: mod});
+
+    if(!procModal) return;
+    var valTexto = isCir ? '$100.000 COP' : '$50.000 COP';
+    document.getElementById('procModalTier').textContent = (isCir ? 'Cirugía Plástica · ' : 'Medicina Estética · ') + mod;
+    document.getElementById('procModalTitle').textContent = svc;
+    document.getElementById('procModalDesc').textContent = desc;
+    document.getElementById('procAnestesia').textContent = isCir ? 'Sedación / General' : 'Tópica / No requiere';
+    document.getElementById('procIncap').textContent = isCir ? '7 a 21 días' : 'Mismo día (0 días)';
+    document.getElementById('procEstadia').textContent = isCir ? '10 a 15 días (Ext.)' : 'Consulta ambulatoria';
+    document.getElementById('procValCost').textContent = valTexto + ' (Abonable)';
+    document.getElementById('procProtocol').textContent = isCir
+      ? 'Realizado en clínica quirúrgica certificada en Bogotá. Incluye valoración médica previa, plan de recuperación con faja y controles postoperatorios.'
+      : 'Realizado por la Dra. Claudia Téllez en consultorio de Usaquén, Bogotá. Incluye valoración facial integral y seguimiento.';
+
+    var waMsg = 'Hola, vi la ficha de ' + svc + ' y deseo agendar mi valoración (' + valTexto + ' abonables). Por favor envíame el link de pago Wompi.';
+    document.getElementById('procWaBtn').href = 'https://wa.me/573166908934?text=' + encodeURIComponent(waMsg);
+
+    procModal.hidden = false;
+    requestAnimationFrame(function(){ procModal.classList.add('is-active'); });
   });
 })();
 
