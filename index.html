@@ -72,34 +72,36 @@
    Limpieza clínica, confianza médica, calidez, feminidad y lujo sobrio.
    ============================================================ */
 :root{
-  /* --- COLOR ANCLA DE MARCA (del logo oficial) --- */
-  --rose:#EDB4A7;              /* Oro rosa claro */
-  --copper:#9E5A4D;            /* Cobre profundo (acento principal de acción) */
-  --copper-dark:#8A4C40;       /* Cobre oscuro (hover botón primario) */
-  --rose-mid:#C08A7D;          /* Tono medio de transición */
-  --rose-gradient:linear-gradient(135deg,#EDB4A7 0%,#C08A7D 50%,#9E5A4D 100%);
-  --accent-word:#B07364;       /* Palabras destacadas en titulares (itálica) */
+  /* --- COLOR ANCLA DE MARCA · CLÍNICA DE ALTA GAMA --- */
+  --rose:#B89A6A;              /* Oro viejo (acentos editoriales y bordes) */
+  --copper:#8C6D3F;            /* Bronce clínico (acento de distinción) */
+  --copper-dark:#725730;       /* Bronce profundo */
+  --rose-mid:#B89A6A;          /* Transición oro viejo */
+  --rose-gradient:linear-gradient(135deg,#1F2A36 0%,#2C3A48 100%);
+  --accent-word:#8C6D3F;       /* Palabras destacadas en titulares (itálica) */
 
-  /* --- FONDOS Y SUPERFICIES (70% de la jerarquía visual) --- */
-  --bg:#FBF8F6;                /* Blanco porcelana cálido (fondo principal) */
-  --bg-alt:#F4ECE8;            /* Nude rosado muy suave (fondo alterno de secciones) */
+  /* --- FONDOS Y SUPERFICIES --- */
+  --bg:#FAF8F4;                /* Porcelana cálida (fondo principal) */
+  --bg-alt:#F1EBE1;            /* Arena suave (fondo alterno de secciones) */
+  --champagne:#E9DFD0;         /* Champán de apoyo */
   --surface:#FFFFFF;           /* Superficie de tarjetas y modales */
-  --line:#EADDD7;              /* Bordes suaves y líneas divisorias cálidas */
-  --shadow-card:0 4px 20px rgba(158,90,77,.08);
-  --shadow-card-hover:0 12px 34px rgba(158,90,77,.14);
+  --line:#E3D9CA;              /* Bordes y líneas divisorias */
+  --viewer-bg:#111111;         /* Negro mate exclusivo para visor de Casos Reales */
+  --shadow-card:0 4px 20px rgba(31,42,54,.06);
+  --shadow-card-hover:0 12px 34px rgba(31,42,54,.12);
 
-  /* --- TIPOGRAFÍA Y NEUTROS (20% de la jerarquía visual) --- */
-  --ink:#3B2F2D;               /* Cacao profundo — titulares y texto destacado (reemplaza al negro) */
-  --body:#5E5250;              /* Texto de cuerpo — contraste AA (>6:1) sobre fondos claros */
-  --muted:#8A7C78;             /* Texto secundario, etiquetas y metadatos */
-  --cacao:#3B2F2D;             /* Fondo topbar y elementos oscuros cacao */
-  --cacao-dark:#2F2422;        /* Fondo footer (único bloque oscuro del sitio) */
-  --footer-text:#EADDD7;       /* Texto sobre fondo cacao del footer (contraste 9:1 AAA) */
+  /* --- TIPOGRAFÍA Y OSCUROS DE AUTORIDAD --- */
+  --ink:#1F2A36;               /* Noche — titulares, botones primarios y autoridad */
+  --body:#424B54;              /* Texto de cuerpo — contraste WCAG AA (>8:1) */
+  --muted:#6E767E;             /* Texto secundario, etiquetas y metadatos */
+  --cacao:#1F2A36;             /* Noche — topbar y cabeceras */
+  --cacao-dark:#161E27;        /* Noche profundo — footer */
+  --footer-text:#E9DFD0;       /* Champán sobre fondo Noche del footer */
 
-  /* --- ACENTO DE CONFIANZA CLÍNICA (10% de la jerarquía visual) --- */
-  --sage:#7E9A8C;              /* Verde salvia — acento de rigor médico (checks, badges IBCS, proceso) */
+  /* --- ACENTO DE SEGURIDAD CLÍNICA --- */
+  --sage:#3E5A4C;              /* Salvia médica — sellos de seguridad y habilitación */
   --sage-light:#E8EFEA;        /* Variante clara de fondo para sellos e iconos */
-  --sage-dark:#507161;         /* Verde salvia profundo para texto sobre fondo salvia claro */
+  --sage-dark:#2E4439;         /* Salvia profundo para texto sobre salvia claro */
 
   /* --- TIPOGRAFÍAS --- */
   --font-display:"Cormorant Garamond",Georgia,"Times New Roman",serif;
@@ -123,7 +125,7 @@
 html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:calc(var(--nav-h) + 12px);overflow-x:clip}
 body{
   margin:0;background:var(--bg);color:var(--body);
-  font-family:var(--font-body);font-weight:300;font-size:17px;line-height:1.7;
+  font-family:var(--font-body);font-weight:400;font-size:17px;line-height:1.68;
   -webkit-font-smoothing:antialiased;overflow-x:hidden;
 }
 img{max-width:100%;height:auto;display:block}
@@ -175,12 +177,12 @@ p{margin:0 0 1em;color:var(--body)}
   transition:transform .25s ease,box-shadow .25s ease,background .25s ease,color .25s ease,border-color .25s ease;
   text-align:center;line-height:1.2;cursor:pointer;
 }
-/* Botón primario: fondo #9E5A4D, texto #FFFFFF, hover #8A4C40 */
+/* Botón primario: fondo Noche #1F2A36, texto #FAF8F4, hover #2C3A48 */
 .btn--primary{
-  background:var(--copper);color:#FFFFFF;box-shadow:0 4px 18px rgba(158,90,77,.24);
+  background:var(--ink);color:#FAF8F4;box-shadow:0 4px 18px rgba(31,42,54,.22);
 }
 .btn--primary:hover{
-  background:var(--copper-dark);transform:translateY(-2px);box-shadow:0 8px 26px rgba(158,90,77,.32);color:#FFFFFF;
+  background:#2C3A48;transform:translateY(-2px);box-shadow:0 8px 26px rgba(31,42,54,.30);color:#FFFFFF;
 }
 /* Botón secundario / ghost: borde 1.5px #C08A7D, texto #9E5A4D, fondo transparente; hover fondo #F4ECE8 */
 .btn--ghost{
@@ -379,7 +381,7 @@ p{margin:0 0 1em;color:var(--body)}
   display:flex;flex-direction:column;gap:7px;box-shadow:var(--shadow-card);
 }
 .svc__card:hover{transform:translateY(-3px);box-shadow:var(--shadow-card-hover);border-color:var(--rose-mid)}
-.svc__card h4{font-size:1.12rem;line-height:1.25;color:var(--ink)}
+.svc__card h4{font-family:var(--font-body);font-size:1.04rem;font-weight:600;line-height:1.3;color:var(--ink)}
 .svc__card p{font-size:.86rem;color:var(--body);margin:0;line-height:1.55}
 .svc__card a{
   margin-top:auto;padding-top:8px;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;
@@ -388,63 +390,86 @@ p{margin:0 0 1em;color:var(--body)}
 .svc__card a:hover{gap:11px;color:var(--copper-dark)}
 
 /* ============================================================
-   7. ANTES / DESPUÉS  (fondo claro, fotos luminosas)
+   7. ANTES / DESPUÉS  (visor clínico negro mate #111111)
    ============================================================ */
+#casos{background:var(--viewer-bg);color:#FAF8F4}
+#casos .eyebrow{color:var(--rose)}
+#casos .eyebrow::before{background:var(--rose)}
+#casos .h-lg{color:#FAF8F4}
+#casos .lead{color:#D5CBB8}
 .ba__filters{display:flex;gap:9px;flex-wrap:wrap;justify-content:center;margin:34px 0 38px}
 .ba__filter{
-  padding:9px 18px;border-radius:var(--r-pill);border:1px solid var(--line);background:var(--surface);
-  font-size:.76rem;letter-spacing:.08em;text-transform:uppercase;color:var(--body);transition:all .25s ease;
+  padding:9px 18px;border-radius:var(--r-pill);border:1px solid rgba(184,154,106,.35);background:rgba(255,255,255,.04);
+  font-size:.76rem;letter-spacing:.08em;text-transform:uppercase;color:#E9DFD0;transition:all .25s ease;
 }
-.ba__filter:hover{border-color:var(--rose-mid);color:var(--copper)}
+.ba__filter:hover{border-color:var(--rose);color:#FFFFFF}
 .ba__filter[aria-pressed="true"]{background:var(--copper);border-color:var(--copper);color:#FFFFFF}
-.ba__grid{display:grid;gap:26px;align-items:start}
+.ba__grid{display:grid;gap:24px;align-items:start}
 @media(min-width:700px){.ba__grid{grid-template-columns:repeat(2,1fr)}}
 @media(min-width:1060px){.ba__grid{grid-template-columns:repeat(3,1fr)}}
 .ba__card{
-  background:var(--surface);border:1px solid var(--line);border-radius:var(--r-lg);
-  overflow:hidden;box-shadow:var(--shadow-card);transition:transform .25s ease,box-shadow .25s ease;
+  background:#1A1A1A;border:1px solid rgba(184,154,106,.22);border-radius:var(--r-lg);
+  overflow:hidden;box-shadow:0 12px 34px rgba(0,0,0,.45);transition:transform .25s ease,box-shadow .25s ease;
 }
-.ba__card:hover{transform:translateY(-3px);box-shadow:var(--shadow-card-hover)}
+.ba__card:hover{transform:translateY(-3px);border-color:rgba(184,154,106,.5)}
 .ba__card[hidden]{display:none}
 
 /* comparador cortina */
 .cmp{
   position:relative;aspect-ratio:4/5;overflow:hidden;user-select:none;-webkit-user-select:none;
-  touch-action:pan-y;cursor:ew-resize;background:var(--bg-alt);
+  touch-action:pan-y;cursor:ew-resize;background:#0D0D0D;
 }
-.cmp__img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.cmp__img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none;transition:filter .35s ease}
+.cmp.is-locked .cmp__img{filter:blur(24px) brightness(.65);transform:scale(1.06)}
+.cmp__consent{
+  position:absolute;inset:0;z-index:6;display:flex;flex-direction:column;align-items:center;justify-content:center;
+  text-align:center;padding:24px;background:rgba(17,17,17,.58);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+  color:#FAF8F4;gap:12px;
+}
+.cmp:not(.is-locked) .cmp__consent{display:none}
+.cmp__consent-badge{
+  font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;color:var(--rose);
+  border:1px solid rgba(184,154,106,.45);padding:4px 12px;border-radius:var(--r-pill);
+}
+.cmp__consent p{font-size:.84rem;color:#E9DFD0;margin:0;max-width:28ch;line-height:1.5}
+.cmp__consent-btn{
+  padding:10px 18px;border-radius:var(--r-pill);background:var(--copper);color:#FFFFFF;
+  font-size:.74rem;font-weight:500;letter-spacing:.08em;text-transform:uppercase;
+  transition:background .2s ease;cursor:pointer;
+}
+.cmp__consent-btn:hover{background:var(--copper-dark)}
 .cmp__after{clip-path:inset(0 0 0 var(--pos,50%))}
 .cmp__tag{
-  position:absolute;bottom:14px;z-index:3;background:rgba(59,47,45,.78);color:#FFFFFF;
+  position:absolute;bottom:14px;z-index:3;background:rgba(17,17,17,.82);color:#FAF8F4;
   font-size:.64rem;letter-spacing:.18em;text-transform:uppercase;padding:6px 12px;border-radius:var(--r-pill);
-  backdrop-filter:blur(6px);pointer-events:none;
+  backdrop-filter:blur(6px);pointer-events:none;border:1px solid rgba(255,255,255,.12);
 }
 .cmp__tag--before{left:14px}
 .cmp__tag--after{right:14px}
 .cmp__handle{
   position:absolute;top:0;bottom:0;left:var(--pos,50%);width:2px;background:rgba(255,255,255,.95);
-  transform:translateX(-50%);z-index:4;pointer-events:none;box-shadow:0 0 14px rgba(0,0,0,.25);
+  transform:translateX(-50%);z-index:4;pointer-events:none;box-shadow:0 0 14px rgba(0,0,0,.35);
 }
 .cmp__knob{
   position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);
-  width:46px;height:46px;border-radius:50%;background:#FFFFFF;box-shadow:0 6px 20px rgba(158,90,77,.25);
-  display:grid;place-items:center;pointer-events:auto;cursor:ew-resize;border:1px solid var(--line);
+  width:46px;height:46px;border-radius:50%;background:#FFFFFF;box-shadow:0 6px 20px rgba(0,0,0,.4);
+  display:grid;place-items:center;pointer-events:auto;cursor:ew-resize;border:1px solid var(--champagne);
 }
-.cmp__knob svg{width:20px;height:20px;fill:var(--copper);display:block}
+.cmp__knob svg{width:20px;height:20px;fill:var(--ink);display:block}
 .cmp__knob:active{cursor:grabbing}
 .cmp__hint{
   position:absolute;top:14px;left:50%;transform:translateX(-50%);z-index:3;
   background:var(--copper);color:#FFFFFF;font-size:.66rem;letter-spacing:.1em;
   text-transform:uppercase;padding:6px 14px;border-radius:var(--r-pill);
-  transition:opacity .4s ease;pointer-events:none;box-shadow:0 4px 12px rgba(158,90,77,.20);
+  transition:opacity .4s ease;pointer-events:none;box-shadow:0 4px 12px rgba(0,0,0,.3);
 }
-.cmp.is-touched .cmp__hint{opacity:0}
-.ba__meta{padding:18px 20px 22px;background:var(--surface)}
-.ba__meta h3{font-size:1.2rem;color:var(--ink);margin-bottom:5px}
-.ba__meta p{font-size:.85rem;color:var(--body);margin:0}
-.ba__full-link{display:inline-flex;align-items:center;gap:6px;font-size:.74rem;letter-spacing:.08em;text-transform:uppercase;color:var(--copper);margin-top:10px;text-decoration:none;font-weight:500;transition:gap .2s ease,color .2s ease}
-.ba__full-link:hover{gap:10px;color:var(--copper-dark)}
-.ba__note{font-size:.78rem;color:var(--muted);margin-top:34px;text-align:center;max-width:70ch;margin-inline:auto}
+.cmp.is-touched .cmp__hint,.cmp.is-locked .cmp__hint{opacity:0}
+.ba__meta{padding:18px 20px 22px;background:#1A1A1A}
+.ba__meta h3{font-family:var(--font-body);font-size:1.05rem;font-weight:600;color:#FAF8F4;margin-bottom:5px}
+.ba__meta p{font-size:.86rem;color:#C9C4BA;margin:0}
+.ba__full-link{display:inline-flex;align-items:center;gap:6px;font-size:.74rem;letter-spacing:.08em;text-transform:uppercase;color:var(--rose);margin-top:10px;text-decoration:none;font-weight:500;transition:gap .2s ease,color .2s ease}
+.ba__full-link:hover{gap:10px;color:#FFFFFF}
+.ba__note{font-size:.78rem;color:#A69F93;margin-top:34px;text-align:center;max-width:70ch;margin-inline:auto}
 
 /* ============================================================
    8. LA DOCTORA
@@ -496,7 +521,7 @@ p{margin:0 0 1em;color:var(--body)}
 .step::after{
   content:"";position:absolute;top:0;left:0;width:36px;height:2.5px;background:var(--sage);border-radius:2px;
 }
-.step h3{font-size:1.18rem;margin-bottom:8px;color:var(--ink)}
+.step h3{font-family:var(--font-body);font-size:1.06rem;font-weight:600;margin-bottom:8px;color:var(--ink)}
 .step p{font-size:.9rem;color:var(--body);margin:0}
 
 /* ============================================================
@@ -601,27 +626,27 @@ p{margin:0 0 1em;color:var(--body)}
    13. LEAD MAGNET (ÚNICO BLOQUE CON DEGRADADO DE MARCA)
    ============================================================ */
 .magnet{
-  background:var(--rose-gradient);color:#FFFFFF;border-radius:var(--r-lg);
+  background:var(--ink);color:#FAF8F4;border-radius:var(--r-lg);
   padding:clamp(30px,5vw,56px);display:grid;gap:30px;align-items:center;position:relative;overflow:hidden;
-  box-shadow:0 14px 44px rgba(158,90,77,.22);
+  box-shadow:0 14px 44px rgba(31,42,54,.22);border:1px solid rgba(184,154,106,.28);
 }
 .magnet::before{content:"";position:absolute;top:-40%;right:-10%;width:420px;height:420px;border-radius:50%;
-  background:radial-gradient(circle,rgba(255,255,255,.24),transparent 68%);pointer-events:none}
+  background:radial-gradient(circle,rgba(184,154,106,.16),transparent 68%);pointer-events:none}
 @media(min-width:860px){.magnet{grid-template-columns:1.15fr .85fr}}
-.magnet h2{color:#FFFFFF}
-.magnet .eyebrow{color:#FFFFFF}
-.magnet .eyebrow::before{background:#FFFFFF}
-.magnet p{color:rgba(255,255,255,.94);margin-bottom:0}
+.magnet h2{color:#FAF8F4}
+.magnet .eyebrow{color:var(--rose)}
+.magnet .eyebrow::before{background:var(--rose)}
+.magnet p{color:#E9DFD0;margin-bottom:0}
 .magnet__form{display:grid;gap:12px;position:relative}
 .magnet__form input{
-  background:#FFFFFF;border:1px solid rgba(255,255,255,.7);color:var(--ink);
-  border-radius:var(--r-sm);padding:14px 16px;box-shadow:0 2px 10px rgba(0,0,0,.06);
+  background:#FFFFFF;border:1px solid var(--champagne);color:var(--ink);
+  border-radius:var(--r-sm);padding:14px 16px;box-shadow:0 2px 10px rgba(0,0,0,.08);
 }
 .magnet__form input::placeholder{color:var(--muted)}
-.magnet__form input:focus{border-color:var(--ink);background:#FFFFFF;outline:none}
-.magnet__form small{color:rgba(255,255,255,.90);font-size:.74rem}
-.magnet__form .btn{background:var(--cacao);color:#FFFFFF;border:0;box-shadow:0 4px 16px rgba(47,36,34,.35)}
-.magnet__form .btn:hover{background:#241B1A;color:#FFFFFF;transform:translateY(-2px)}
+.magnet__form input:focus{border-color:var(--rose);background:#FFFFFF;outline:none}
+.magnet__form small{color:#D5CBB8;font-size:.76rem}
+.magnet__form .btn{background:var(--copper);color:#FFFFFF;border:0;box-shadow:0 4px 16px rgba(140,109,63,.35)}
+.magnet__form .btn:hover{background:var(--copper-dark);color:#FFFFFF;transform:translateY(-2px)}
 
 /* ============================================================
    14. PREGUNTAS FRECUENTES (FAQ)
@@ -793,7 +818,7 @@ p{margin:0 0 1em;color:var(--body)}
       <span>🕑 Lun a Vie 9:00 a.m. – 5:00 p.m. · Sáb 9:00 a.m. – 1:00 p.m.</span>
     </div>
     <div class="topbar__social">
-      <a href="https://wa.me/573122980995?text=Hola%2C%20vengo%20de%20la%20p%C3%A1gina%20web%20y%20quiero%20informaci%C3%B3n" target="_blank" rel="noopener" aria-label="Escribir a WhatsApp de la Dra. Claudia Téllez">+57 312 298 0995</a>
+      <a href="https://wa.me/573166908934?text=Hola%2C%20vengo%20de%20la%20p%C3%A1gina%20web%20y%20quiero%20informaci%C3%B3n" target="_blank" rel="noopener" aria-label="Escribir a WhatsApp de la Dra. Claudia Téllez">+57 316 690 8934</a>
       <a href="https://www.instagram.com/doctoraclaudiatellez/" target="_blank" rel="noopener" class="topbar__ig" aria-label="Instagram @doctoraclaudiatellez">
         <svg class="ig-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
         <span>Instagram</span>
@@ -835,7 +860,7 @@ p{margin:0 0 1em;color:var(--body)}
   <a class="drawer__link" href="#doctora">La Doctora <span>→</span></a>
   <a class="drawer__link" href="#enfoque">Enfoque integral <span>→</span></a>
   <a class="drawer__link" href="#proceso">Proceso <span>→</span></a>
-  <a class="drawer__link" href="#diagnostico">Diagnóstico gratis <span>→</span></a>
+  <a class="drawer__link" href="#diagnostico">Valoración médica <span>→</span></a>
   <a class="drawer__link" href="#faq">Preguntas frecuentes <span>→</span></a>
   <a class="drawer__link" href="#contacto">Contacto <span>→</span></a>
   <a class="drawer__link" href="https://www.instagram.com/doctoraclaudiatellez/" target="_blank" rel="noopener" style="display:flex;align-items:center;gap:10px">
@@ -862,8 +887,8 @@ p{margin:0 0 1em;color:var(--body)}
       </div>
 
       <div class="btn-row">
-        <a href="#diagnostico" class="btn btn--primary">Diagnóstico gratis en 60 segundos</a>
-        <a href="#casos" class="btn btn--ghost">Ver casos reales</a>
+        <a href="#diagnostico" class="btn btn--primary">Solicitar valoración médica</a>
+        <a href="servicios.html" class="btn btn--ghost">Ver procedimientos</a>
       </div>
     </div>
 
@@ -1001,21 +1026,47 @@ p{margin:0 0 1em;color:var(--body)}
       <h2 class="h-lg">De la duda al resultado en cuatro pasos</h2>
     </div>
     <div class="steps">
-      <article class="step reveal"><h3>Diagnóstico online</h3><p>Respondes 5 preguntas y recibes por WhatsApp una primera orientación sobre qué línea de tratamiento te corresponde.</p></article>
-      <article class="step reveal"><h3>Valoración en consulta</h3><p>Examen médico presencial ($50.000 COP), revisión de antecedentes y propuesta de plan con tiempos, cuidados y opciones de financiación.</p></article>
-      <article class="step reveal"><h3>Procedimiento</h3><p>Se realiza en consultorio o en clínica habilitada según el caso, con protocolo de seguridad y acompañamiento completo.</p></article>
-      <article class="step reveal"><h3>Seguimiento</h3><p>Controles programados, cuidados post-procedimiento y terapias de sostenimiento para proteger tu resultado.</p></article>
+      <article class="step reveal"><h3>Orientación inicial</h3><p>Respondes 5 preguntas sobre tus objetivos para recibir por WhatsApp una orientación inicial personalizada.</p></article>
+      <article class="step reveal"><h3>Valoración en consulta</h3><p>Consulta médica con la Dra. Claudia Téllez ($100.000 COP cirugía / $50.000 COP inyectables, abonables al procedimiento).</p></article>
+      <article class="step reveal"><h3>Procedimiento</h3><p>Se realiza en consultorio o en clínica quirúrgica certificada en Bogotá, con protocolo de seguridad y acompañamiento completo.</p></article>
+      <article class="step reveal"><h3>Seguimiento</h3><p>Controles programados según el procedimiento, cuidados postoperatorios y terapias propias o con aliados especializados.</p></article>
     </div>
   </div>
 </section>
 
-<!-- ==================== 07 · EMBUDO / QUIZ ==================== -->
+<!-- ==================== 07 · VALORACIÓN Y ORIENTACIÓN ==================== -->
 <section class="section funnel" id="diagnostico">
   <div class="wrap">
     <div class="center reveal">
-      <p class="eyebrow">Diagnóstico estético gratuito</p>
-      <h2 class="h-lg">¿Qué tratamiento es el indicado para ti?</h2>
-      <p class="lead">Cinco preguntas, sesenta segundos. Al terminar recibes una orientación personalizada y agendas tu valoración directamente por WhatsApp.</p>
+      <p class="eyebrow">Valoración médica personalizada</p>
+      <h2 class="h-lg">Agenda tu valoración con la Dra. Claudia Téllez</h2>
+      <p class="lead">El valor de tu valoración es <strong>100% abonable al procedimiento</strong>. Solicita tu enlace de pago seguro por Wompi directamente con nuestro asistente de WhatsApp.</p>
+    </div>
+
+    <div style="display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));margin:34px 0 38px">
+      <article style="background:var(--surface);border:1px solid var(--line);border-radius:var(--r-lg);padding:26px;box-shadow:var(--shadow-card);display:flex;flex-direction:column;justify-content:space-between;gap:16px">
+        <div>
+          <span style="display:inline-block;font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--sage-dark);background:var(--sage-light);padding:4px 12px;border-radius:var(--r-pill);font-weight:600;margin-bottom:10px">Cirugía Plástica · Abonable</span>
+          <h3 class="h-md" style="margin-bottom:8px">Valoración Quirúrgica</h3>
+          <p style="font-size:.92rem;margin:0">Evaluación médica presencial o virtual (Colombia, Houston y España), definición de técnica en clínica certificada y cotización personalizada.</p>
+        </div>
+        <div style="border-top:1px solid var(--line);padding-top:16px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap">
+          <strong style="font-family:var(--font-display);font-size:1.85rem;color:var(--ink)">$100.000 COP</strong>
+          <a class="btn btn--primary" href="https://wa.me/573166908934?text=Hola%2C%20deseo%20agendar%20mi%20Valoraci%C3%B3n%20de%20Cirug%C3%ADa%20Pl%C3%A1stica%20(%24100.000%20COP%20abonables).%20Por%20favor%20env%C3%ADame%20el%20link%20de%20pago%20Wompi." target="_blank" rel="noopener">Pagar con Wompi vía WhatsApp</a>
+        </div>
+      </article>
+
+      <article style="background:var(--surface);border:1px solid var(--line);border-radius:var(--r-lg);padding:26px;box-shadow:var(--shadow-card);display:flex;flex-direction:column;justify-content:space-between;gap:16px">
+        <div>
+          <span style="display:inline-block;font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--sage-dark);background:var(--sage-light);padding:4px 12px;border-radius:var(--r-pill);font-weight:600;margin-bottom:10px">Medicina Estética · Abonable</span>
+          <h3 class="h-md" style="margin-bottom:8px">Valoración Inyectables</h3>
+          <p style="font-size:.92rem;margin:0">Diagnóstico facial integral para toxina botulínica, ácido hialurónico, bioestimuladores e hilos tensores con plan a la medida.</p>
+        </div>
+        <div style="border-top:1px solid var(--line);padding-top:16px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap">
+          <strong style="font-family:var(--font-display);font-size:1.85rem;color:var(--ink)">$50.000 COP</strong>
+          <a class="btn btn--primary" href="https://wa.me/573166908934?text=Hola%2C%20deseo%20agendar%20mi%20Valoraci%C3%B3n%20de%20Inyectables%20(%2450.000%20COP%20abonables).%20Por%20favor%20env%C3%ADame%20el%20link%20de%20pago%20Wompi." target="_blank" rel="noopener">Pagar con Wompi vía WhatsApp</a>
+        </div>
+      </article>
     </div>
 
     <div class="quiz" id="quiz">
@@ -1056,23 +1107,30 @@ p{margin:0 0 1em;color:var(--body)}
 <section class="section section--alt" id="reels">
   <div class="wrap">
     <div class="center reveal">
-      <p class="eyebrow">Comunidad &amp; Procedimientos en vivo</p>
+      <p class="eyebrow">Comunidad &amp; Procedimientos</p>
       <h2 class="h-lg">La Doctora en acción</h2>
-      <p class="lead">Explicaciones médicas, casos reales y el día a día en consulta directamente desde nuestro Instagram.</p>
+      <p class="lead">Explicaciones médicas, criterios de seguridad y resultados naturales directamente en nuestro Instagram oficial.</p>
     </div>
 
     <div class="reels__grid reveal">
-      <div class="reels__item">
-        <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/Dc4r6vytSyF/?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14" style="background:#FFF;border:0;border-radius:12px;box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15);margin:1px;max-width:540px;min-width:326px;padding:0;width:99.375%;width:-webkit-calc(100% - 2px);width:calc(100% - 2px);"><div style="padding:16px;"><a href="https://www.instagram.com/reel/Dc4r6vytSyF/?utm_source=ig_embed&amp;utm_campaign=loading" style="background:#FFFFFF;line-height:0;padding:0 0;text-align:center;text-decoration:none;width:100%;" target="_blank"><div style="display:flex;flex-direction:row;align-items:center;"><div style="background-color:#F4F4F4;border-radius:50%;flex-grow:0;height:40px;margin-right:14px;width:40px;"></div><div style="display:flex;flex-direction:column;flex-grow:1;justify-content:center;"><div style="background-color:#F4F4F4;border-radius:4px;flex-grow:0;height:14px;margin-bottom:6px;width:100px;"></div><div style="background-color:#F4F4F4;border-radius:4px;flex-grow:0;height:14px;width:60px;"></div></div></div><div style="padding:19% 0;"></div><div style="display:block;height:50px;margin:0 auto 12px;width:50px;"><svg width="50px" height="50px" viewBox="0 0 60 60" version="1.1" xmlns="https://www.w3.org/2000/svg"><g stroke="none" stroke-width="1" fill="none" fill-rule="evenodd"><g transform="translate(-511.000000, -20.000000)" fill="#000000"><g><path d="M556.869,30.41 C554.814,30.41 553.148,32.076 553.148,34.131 C553.148,36.186 554.814,37.852 556.869,37.852 C558.924,37.852 560.59,36.186 560.59,34.131 C560.59,32.076 558.924,30.41 556.869,30.41 M541,60.657 C535.114,60.657 530.342,55.887 530.342,50 C530.342,44.114 535.114,39.342 541,39.342 C546.887,39.342 551.658,44.114 551.658,50 C551.658,55.887 546.887,60.657 541,60.657 M541,33.886 C532.1,33.886 524.886,41.1 524.886,50 C524.886,58.899 532.1,66.113 541,66.113 C549.9,66.113 557.115,58.899 557.115,50 C557.115,41.1 549.9,33.886 541,33.886 M565.378,62.101 C565.244,65.022 564.756,66.606 564.346,67.663 C563.803,69.06 563.154,70.057 562.106,71.106 C561.058,72.155 560.06,72.803 558.662,73.347 C557.607,73.757 556.021,74.244 553.102,74.378 C549.944,74.521 548.997,74.552 541,74.552 C533.003,74.552 532.056,74.521 528.898,74.378 C525.979,74.244 524.393,73.757 523.338,73.347 C521.94,72.803 520.942,72.155 519.894,71.106 C518.846,70.057 518.197,69.06 517.654,67.663 C517.244,66.606 516.755,65.022 516.623,62.101 C516.479,58.943 516.448,57.996 516.448,50 C516.448,42.003 516.479,41.056 516.623,37.899 C516.755,34.978 517.244,33.391 517.654,32.338 C518.197,30.938 518.846,29.942 519.894,28.894 C520.942,27.846 521.94,27.196 523.338,26.654 C524.393,26.244 525.979,25.756 528.898,25.623 C532.057,25.479 533.004,25.448 541,25.448 C548.997,25.448 549.943,25.479 553.102,25.623 C556.021,25.756 557.607,26.244 558.662,26.654 C560.06,27.196 561.058,27.846 562.106,28.894 C563.154,29.942 563.803,30.938 564.346,32.338 C564.756,33.391 565.244,34.978 565.378,37.899 C565.522,41.056 565.552,42.003 565.552,50 C565.552,57.996 565.522,58.943 565.378,62.101 M570.82,37.631 C570.674,34.438 570.167,32.258 569.425,30.349 C568.659,28.377 567.633,26.702 565.965,25.035 C564.297,23.368 562.623,22.342 560.652,21.575 C558.743,20.834 556.562,20.326 553.369,20.18 C550.169,20.033 549.148,20 541,20 C532.853,20 531.831,20.033 528.631,20.18 C525.438,20.326 523.257,20.834 521.349,21.575 C519.376,22.342 517.703,23.368 516.035,25.035 C514.368,26.702 513.342,28.377 512.574,30.349 C511.834,32.258 511.326,34.438 511.181,37.631 C511.035,40.831 511,41.851 511,50 C511,58.147 511.035,59.17 511.181,62.369 C511.326,65.562 511.834,67.743 512.574,69.651 C513.342,71.625 514.368,73.296 516.035,74.965 C517.703,76.634 519.376,77.658 521.349,78.425 C523.257,79.167 525.438,79.673 528.631,79.82 C531.831,79.965 532.853,80.001 541,80.001 C549.148,80.001 550.169,79.965 553.369,79.82 C556.562,79.673 558.743,79.167 560.652,78.425 C562.623,77.658 564.297,76.634 565.965,74.965 C567.633,73.296 568.659,71.625 569.425,69.651 C570.167,67.743 570.674,65.562 570.82,62.369 C570.966,59.17 571,58.147 571,50 C571,41.851 570.966,40.831 570.82,37.631"></path></g></g></g></svg></div><div style="padding-top:8px;"><div style="color:#3897f0;font-family:Arial,sans-serif;font-size:14px;font-style:normal;font-weight:550;line-height:18px;">Ver esta publicación en Instagram</div></div><div style="padding:12.5% 0;"></div><div style="display:flex;flex-direction:row;margin-bottom:14px;align-items:center;"><div><div style="background-color:#F4F4F4;border-radius:50%;height:12.5px;width:12.5px;transform:translateX(0px) translateY(7px);"></div><div style="background-color:#F4F4F4;height:12.5px;transform:rotate(-45deg) translateX(3px) translateY(1px);width:12.5px;flex-grow:0;margin-right:14px;margin-left:2px;"></div><div style="background-color:#F4F4F4;border-radius:50%;height:12.5px;width:12.5px;transform:translateX(9px) translateY(-18px);"></div></div><div style="margin-left:8px;"><div style="background-color:#F4F4F4;border-radius:50%;flex-grow:0;height:20px;width:20px;"></div><div style="width:0;height:0;border-top:2px solid transparent;border-left:6px solid #f4f4f4;border-bottom:2px solid transparent;transform:translateX(16px) translateY(-4px) rotate(30deg)"></div></div><div style="margin-left:auto;"><div style="width:0px;border-top:8px solid #F4F4F4;border-right:8px solid transparent;transform:translateY(16px);"></div><div style="background-color:#F4F4F4;flex-grow:0;height:12px;width:16px;transform:translateY(-4px);"></div><div style="width:0;height:0;border-top:8px solid #F4F4F4;border-left:8px solid transparent;transform:translateY(-4px) translateX(8px);"></div></div></div><div style="display:flex;flex-direction:column;flex-grow:1;justify-content:center;margin-bottom:24px;"><div style="background-color:#F4F4F4;border-radius:4px;flex-grow:0;height:14px;margin-bottom:6px;width:224px;"></div><div style="background-color:#F4F4F4;border-radius:4px;flex-grow:0;height:14px;width:144px;"></div></div></a><p style="color:#c9c8cd;font-family:Arial,sans-serif;font-size:14px;line-height:17px;margin-bottom:0;margin-top:8px;overflow:hidden;padding:8px 0 7px;text-align:center;text-overflow:ellipsis;white-space:nowrap;"><a href="https://www.instagram.com/reel/Dc4r6vytSyF/?utm_source=ig_embed&amp;utm_campaign=loading" style="color:#c9c8cd;font-family:Arial,sans-serif;font-size:14px;font-style:normal;font-weight:normal;line-height:17px;text-decoration:none;" target="_blank">Ver Reel en Instagram</a></p></div></blockquote>
-      </div>
-
-      <div class="reels__item">
-        <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DdIWsIYtmk0/?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14" style="background:#FFF;border:0;border-radius:12px;box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15);margin:1px;max-width:540px;min-width:326px;padding:0;width:99.375%;width:-webkit-calc(100% - 2px);width:calc(100% - 2px);"><div style="padding:16px;"><a href="https://www.instagram.com/reel/DdIWsIYtmk0/?utm_source=ig_embed&amp;utm_campaign=loading" style="background:#FFFFFF;line-height:0;padding:0 0;text-align:center;text-decoration:none;width:100%;" target="_blank"><div style="display:flex;flex-direction:row;align-items:center;"><div style="background-color:#F4F4F4;border-radius:50%;flex-grow:0;height:40px;margin-right:14px;width:40px;"></div><div style="display:flex;flex-direction:column;flex-grow:1;justify-content:center;"><div style="background-color:#F4F4F4;border-radius:4px;flex-grow:0;height:14px;margin-bottom:6px;width:100px;"></div><div style="background-color:#F4F4F4;border-radius:4px;flex-grow:0;height:14px;width:60px;"></div></div></div><div style="padding:19% 0;"></div><div style="display:block;height:50px;margin:0 auto 12px;width:50px;"><svg width="50px" height="50px" viewBox="0 0 60 60" version="1.1" xmlns="https://www.w3.org/2000/svg"><g stroke="none" stroke-width="1" fill="none" fill-rule="evenodd"><g transform="translate(-511.000000, -20.000000)" fill="#000000"><g><path d="M556.869,30.41 C554.814,30.41 553.148,32.076 553.148,34.131 C553.148,36.186 554.814,37.852 556.869,37.852 C558.924,37.852 560.59,36.186 560.59,34.131 C560.59,32.076 558.924,30.41 556.869,30.41 M541,60.657 C535.114,60.657 530.342,55.887 530.342,50 C530.342,44.114 535.114,39.342 541,39.342 C546.887,39.342 551.658,44.114 551.658,50 C551.658,55.887 546.887,60.657 541,60.657 M541,33.886 C532.1,33.886 524.886,41.1 524.886,50 C524.886,58.899 532.1,66.113 541,66.113 C549.9,66.113 557.115,58.899 557.115,50 C557.115,41.1 549.9,33.886 541,33.886 M565.378,62.101 C565.244,65.022 564.756,66.606 564.346,67.663 C563.803,69.06 563.154,70.057 562.106,71.106 C561.058,72.155 560.06,72.803 558.662,73.347 C557.607,73.757 556.021,74.244 553.102,74.378 C549.944,74.521 548.997,74.552 541,74.552 C533.003,74.552 532.056,74.521 528.898,74.378 C525.979,74.244 524.393,73.757 523.338,73.347 C521.94,72.803 520.942,72.155 519.894,71.106 C518.846,70.057 518.197,69.06 517.654,67.663 C517.244,66.606 516.755,65.022 516.623,62.101 C516.479,58.943 516.448,57.996 516.448,50 C516.448,42.003 516.479,41.056 516.623,37.899 C517.755,34.978 517.244,33.391 517.654,32.338 C518.197,30.938 518.846,29.942 519.894,28.894 C520.942,27.846 521.94,27.196 523.338,26.654 C524.393,26.244 525.979,25.756 528.898,25.623 C532.057,25.479 533.004,25.448 541,25.448 C548.997,25.448 549.943,25.479 553.102,25.623 C556.021,25.756 557.607,26.244 558.662,26.654 C560.06,27.196 561.058,27.846 562.106,28.894 C563.154,29.942 563.803,30.938 564.346,32.338 C564.756,33.391 565.244,34.978 565.378,37.899 C565.522,41.056 565.552,42.003 565.552,50 C565.552,57.996 565.522,58.943 565.378,62.101 M570.82,37.631 C570.674,34.438 570.167,32.258 569.425,30.349 C568.659,28.377 567.633,26.702 565.965,25.035 C564.297,23.368 562.623,22.342 560.652,21.575 C558.743,20.834 556.562,20.326 553.369,20.18 C550.169,20.033 549.148,20 541,20 C532.853,20 531.831,20.033 528.631,20.18 C525.438,20.326 523.257,20.834 521.349,21.575 C519.376,22.342 517.703,23.368 516.035,25.035 C514.368,26.702 513.342,28.377 512.574,30.349 C511.834,32.258 511.326,34.438 511.181,37.631 C511.035,40.831 511,41.851 511,50 C511,58.147 511.035,59.17 511.181,62.369 C511.326,65.562 511.834,67.743 512.574,69.651 C513.342,71.625 514.368,73.296 516.035,74.965 C517.703,76.634 519.376,77.658 521.349,78.425 C523.257,79.167 525.438,79.673 528.631,79.82 C531.831,79.965 532.853,80.001 541,80.001 C549.148,80.001 550.169,79.965 553.369,79.82 C556.562,79.673 558.743,79.167 560.652,78.425 C562.623,77.658 564.297,76.634 565.965,74.965 C567.633,73.296 568.659,71.625 569.425,69.651 C570.167,67.743 570.674,65.562 570.82,62.369 C570.966,59.17 571,58.147 571,50 C571,41.851 570.966,40.831 570.82,37.631"></path></g></g></g></svg></div><div style="padding-top:8px;"><div style="color:#3897f0;font-family:Arial,sans-serif;font-size:14px;font-style:normal;font-weight:550;line-height:18px;">Ver esta publicación en Instagram</div></div><div style="padding:12.5% 0;"></div><div style="display:flex;flex-direction:row;margin-bottom:14px;align-items:center;"><div><div style="background-color:#F4F4F4;border-radius:50%;height:12.5px;width:12.5px;transform:translateX(0px) translateY(7px);"></div><div style="background-color:#F4F4F4;height:12.5px;transform:rotate(-45deg) translateX(3px) translateY(1px);width:12.5px;flex-grow:0;margin-right:14px;margin-left:2px;"></div><div style="background-color:#F4F4F4;border-radius:50%;height:12.5px;width:12.5px;transform:translateX(9px) translateY(-18px);"></div></div><div style="margin-left:8px;"><div style="background-color:#F4F4F4;border-radius:50%;flex-grow:0;height:20px;width:20px;"></div><div style="width:0;height:0;border-top:2px solid transparent;border-left:6px solid #f4f4f4;border-bottom:2px solid transparent;transform:translateX(16px) translateY(-4px) rotate(30deg)"></div></div><div style="margin-left:auto;"><div style="width:0px;border-top:8px solid #F4F4F4;border-right:8px solid transparent;transform:translateY(16px);"></div><div style="background-color:#F4F4F4;flex-grow:0;height:12px;width:16px;transform:translateY(-4px);"></div><div style="width:0;height:0;border-top:8px solid #F4F4F4;border-left:8px solid transparent;transform:translateY(-4px) translateX(8px);"></div></div></div><div style="display:flex;flex-direction:column;flex-grow:1;justify-content:center;margin-bottom:24px;"><div style="background-color:#F4F4F4;border-radius:4px;flex-grow:0;height:14px;margin-bottom:6px;width:224px;"></div><div style="background-color:#F4F4F4;border-radius:4px;flex-grow:0;height:14px;width:144px;"></div></div></a><p style="color:#c9c8cd;font-family:Arial,sans-serif;font-size:14px;line-height:17px;margin-bottom:0;margin-top:8px;overflow:hidden;padding:8px 0 7px;text-align:center;text-overflow:ellipsis;white-space:nowrap;"><a href="https://www.instagram.com/reel/DdIWsIYtmk0/?utm_source=ig_embed&amp;utm_campaign=loading" style="color:#c9c8cd;font-family:Arial,sans-serif;font-size:14px;font-style:normal;font-weight:normal;line-height:17px;text-decoration:none;" target="_blank">Ver Reel en Instagram</a></p></div></blockquote>
-      </div>
-
-      <div class="reels__item">
-        <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/Db8mN3UM4Ww/?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14" style="background:#FFF;border:0;border-radius:12px;box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15);margin:1px;max-width:540px;min-width:326px;padding:0;width:99.375%;width:-webkit-calc(100% - 2px);width:calc(100% - 2px);"><div style="padding:16px;"><a href="https://www.instagram.com/reel/Db8mN3UM4Ww/?utm_source=ig_embed&amp;utm_campaign=loading" style="background:#FFFFFF;line-height:0;padding:0 0;text-align:center;text-decoration:none;width:100%;" target="_blank"><div style="display:flex;flex-direction:row;align-items:center;"><div style="background-color:#F4F4F4;border-radius:50%;flex-grow:0;height:40px;margin-right:14px;width:40px;"></div><div style="display:flex;flex-direction:column;flex-grow:1;justify-content:center;"><div style="background-color:#F4F4F4;border-radius:4px;flex-grow:0;height:14px;margin-bottom:6px;width:100px;"></div><div style="background-color:#F4F4F4;border-radius:4px;flex-grow:0;height:14px;width:60px;"></div></div></div><div style="padding:19% 0;"></div><div style="display:block;height:50px;margin:0 auto 12px;width:50px;"><svg width="50px" height="50px" viewBox="0 0 60 60" version="1.1" xmlns="https://www.w3.org/2000/svg"><g stroke="none" stroke-width="1" fill="none" fill-rule="evenodd"><g transform="translate(-511.000000, -20.000000)" fill="#000000"><g><path d="M556.869,30.41 C554.814,30.41 553.148,32.076 553.148,34.131 C553.148,36.186 554.814,37.852 556.869,37.852 C558.924,37.852 560.59,36.186 560.59,34.131 C560.59,32.076 558.924,30.41 556.869,30.41 M541,60.657 C535.114,60.657 530.342,55.887 530.342,50 C530.342,44.114 535.114,39.342 541,39.342 C546.887,39.342 551.658,44.114 551.658,50 C551.658,55.887 546.887,60.657 541,60.657 M541,33.886 C532.1,33.886 524.886,41.1 524.886,50 C524.886,58.899 532.1,66.113 541,66.113 C549.9,66.113 557.115,58.899 557.115,50 C557.115,41.1 549.9,33.886 541,33.886 M565.378,62.101 C565.244,65.022 564.756,66.606 564.346,67.663 C563.803,69.06 563.154,70.057 562.106,71.106 C561.058,72.155 560.06,72.803 558.662,73.347 C557.607,73.757 556.021,74.244 553.102,74.378 C549.944,74.521 548.997,74.552 541,74.552 C533.003,74.552 532.056,74.521 528.898,74.378 C525.979,74.244 524.393,73.757 523.338,73.347 C521.94,72.803 520.942,72.155 519.894,71.106 C518.846,70.057 518.197,69.06 517.654,67.663 C517.244,66.606 516.755,65.022 516.623,62.101 C516.479,58.943 516.448,57.996 516.448,50 C516.448,42.003 516.479,41.056 516.623,37.899 C516.755,34.978 517.244,33.391 517.654,32.338 C518.197,30.938 518.846,29.942 519.894,28.894 C520.942,27.846 521.94,27.196 523.338,26.654 C524.393,26.244 525.979,25.756 528.898,25.623 C532.057,25.479 533.004,25.448 541,25.448 C548.997,25.448 549.943,25.479 553.102,25.623 C556.021,25.756 557.607,26.244 558.662,26.654 C560.06,27.196 561.058,27.846 562.106,28.894 C563.154,29.942 563.803,30.938 564.346,32.338 C564.756,33.391 565.244,34.978 565.378,37.899 C565.522,41.056 565.552,42.003 565.552,50 C565.552,57.996 565.522,58.943 565.378,62.101 M570.82,37.631 C570.674,34.438 570.167,32.258 569.425,30.349 C568.659,28.377 567.633,26.702 565.965,25.035 C564.297,23.368 562.623,22.342 560.652,21.575 C558.743,20.834 556.562,20.326 553.369,20.18 C550.169,20.033 549.148,20 541,20 C532.853,20 531.831,20.033 528.631,20.18 C525.438,20.326 523.257,20.834 521.349,21.575 C519.376,22.342 517.703,23.368 516.035,25.035 C514.368,26.702 513.342,28.377 512.574,30.349 C511.834,32.258 511.326,34.438 511.181,37.631 C511.035,40.831 511,41.851 511,50 C511,58.147 511.035,59.17 511.181,62.369 C511.326,65.562 511.834,67.743 512.574,69.651 C513.342,71.625 514.368,73.296 516.035,74.965 C517.703,76.634 519.376,77.658 521.349,78.425 C523.257,79.167 525.438,79.673 528.631,79.82 C531.831,79.965 532.853,80.001 541,80.001 C549.148,80.001 550.169,79.965 553.369,79.82 C556.562,79.673 558.743,79.167 560.652,78.425 C562.623,77.658 564.297,76.634 565.965,74.965 C567.633,73.296 568.659,71.625 569.425,69.651 C570.167,67.743 570.674,65.562 570.82,62.369 C570.966,59.17 571,58.147 571,50 C571,41.851 570.966,40.831 570.82,37.631"></path></g></g></g></svg></div><div style="padding-top:8px;"><div style="color:#3897f0;font-family:Arial,sans-serif;font-size:14px;font-style:normal;font-weight:550;line-height:18px;">Ver esta publicación en Instagram</div></div><div style="padding:12.5% 0;"></div><div style="display:flex;flex-direction:row;margin-bottom:14px;align-items:center;"><div><div style="background-color:#F4F4F4;border-radius:50%;height:12.5px;width:12.5px;transform:translateX(0px) translateY(7px);"></div><div style="background-color:#F4F4F4;height:12.5px;transform:rotate(-45deg) translateX(3px) translateY(1px);width:12.5px;flex-grow:0;margin-right:14px;margin-left:2px;"></div><div style="background-color:#F4F4F4;border-radius:50%;height:12.5px;width:12.5px;transform:translateX(9px) translateY(-18px);"></div></div><div style="margin-left:8px;"><div style="background-color:#F4F4F4;border-radius:50%;flex-grow:0;height:20px;width:20px;"></div><div style="width:0;height:0;border-top:2px solid transparent;border-left:6px solid #f4f4f4;border-bottom:2px solid transparent;transform:translateX(16px) translateY(-4px) rotate(30deg)"></div></div><div style="margin-left:auto;"><div style="width:0px;border-top:8px solid #F4F4F4;border-right:8px solid transparent;transform:translateY(16px);"></div><div style="background-color:#F4F4F4;flex-grow:0;height:12px;width:16px;transform:translateY(-4px);"></div><div style="width:0;height:0;border-top:8px solid #F4F4F4;border-left:8px solid transparent;transform:translateY(-4px) translateX(8px);"></div></div></div><div style="display:flex;flex-direction:column;flex-grow:1;justify-content:center;margin-bottom:24px;"><div style="background-color:#F4F4F4;border-radius:4px;flex-grow:0;height:14px;margin-bottom:6px;width:224px;"></div><div style="background-color:#F4F4F4;border-radius:4px;flex-grow:0;height:14px;width:144px;"></div></div></a><p style="color:#c9c8cd;font-family:Arial,sans-serif;font-size:14px;line-height:17px;margin-bottom:0;margin-top:8px;overflow:hidden;padding:8px 0 7px;text-align:center;text-overflow:ellipsis;white-space:nowrap;"><a href="https://www.instagram.com/reel/Db8mN3UM4Ww/?utm_source=ig_embed&amp;utm_campaign=loading" style="color:#c9c8cd;font-family:Arial,sans-serif;font-size:14px;font-style:normal;font-weight:normal;line-height:17px;text-decoration:none;" target="_blank">Ver Reel en Instagram</a></p></div></blockquote>
-      </div>
+      <a href="https://www.instagram.com/reel/Dc4r6vytSyF/" target="_blank" rel="noopener" style="background:var(--surface);border:1px solid var(--line);border-radius:var(--r-lg);padding:24px;display:flex;flex-direction:column;gap:14px;box-shadow:var(--shadow-card);width:100%">
+        <span style="font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--copper);font-weight:600">Instagram Reel · @doctoraclaudiatellez</span>
+        <strong style="font-family:var(--font-display);font-size:1.45rem;color:var(--ink);line-height:1.2">Criterios médicos antes de una cirugía plástica</strong>
+        <p style="font-size:.9rem;margin:0">Cómo planificamos cada procedimiento en clínica quirúrgica certificada en Bogotá.</p>
+        <span style="margin-top:auto;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink);font-weight:600">Ver video en Instagram &rarr;</span>
+      </a>
+      <a href="https://www.instagram.com/reel/DdIWsIYtmk0/" target="_blank" rel="noopener" style="background:var(--surface);border:1px solid var(--line);border-radius:var(--r-lg);padding:24px;display:flex;flex-direction:column;gap:14px;box-shadow:var(--shadow-card);width:100%">
+        <span style="font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--copper);font-weight:600">Instagram Reel · @doctoraclaudiatellez</span>
+        <strong style="font-family:var(--font-display);font-size:1.45rem;color:var(--ink);line-height:1.2">Armonización facial y naturalidad</strong>
+        <p style="font-size:.9rem;margin:0">Rejuvenecimiento facial respetando tu estructura anatómica y expresión.</p>
+        <span style="margin-top:auto;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink);font-weight:600">Ver video en Instagram &rarr;</span>
+      </a>
+      <a href="https://www.instagram.com/reel/Db8mN3UM4Ww/" target="_blank" rel="noopener" style="background:var(--surface);border:1px solid var(--line);border-radius:var(--r-lg);padding:24px;display:flex;flex-direction:column;gap:14px;box-shadow:var(--shadow-card);width:100%">
+        <span style="font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--copper);font-weight:600">Instagram Reel · @doctoraclaudiatellez</span>
+        <strong style="font-family:var(--font-display);font-size:1.45rem;color:var(--ink);line-height:1.2">Recuperación y postoperatorio integral</strong>
+        <p style="font-size:.9rem;margin:0">Protocolo de seguimiento clínico y terapias para proteger tus resultados.</p>
+        <span style="margin-top:auto;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink);font-weight:600">Ver video en Instagram &rarr;</span>
+      </a>
     </div>
 
     <div class="center" style="margin-top:40px">
@@ -1083,7 +1141,6 @@ p{margin:0 0 1em;color:var(--body)}
     </div>
   </div>
 </section>
-<script async src="https://www.instagram.com/embed.js"></script>
 
 <!-- ==================== 09 · LEAD MAGNET ==================== -->
 <section class="section" id="guia">
@@ -1131,23 +1188,22 @@ p{margin:0 0 1em;color:var(--body)}
           <p>Otua Centro de Negocios · Cra 19 # 108-45, Usaquén, Bogotá D.C.<br>
           <a id="grDir" href="#" target="_blank" rel="noopener" style="font-size:.86rem;color:var(--rose-deep);text-decoration:underline">Cómo llegar en Google Maps →</a></p>
         </div></div>
-        <div class="contact__row"><i>💬</i><div><strong>WhatsApp</strong><a href="https://wa.me/573122980995" target="_blank" rel="noopener">+57 312 298 0995</a></div></div>
+        <div class="contact__row"><i>💬</i><div><strong>WhatsApp</strong><a href="https://wa.me/573166908934" target="_blank" rel="noopener">+57 316 690 8934</a></div></div>
         <div class="contact__row"><i>📸</i><div><strong>Instagram</strong><a href="https://www.instagram.com/doctoraclaudiatellez/" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:6px"><svg class="ig-icon" viewBox="0 0 24 24" aria-hidden="true" style="width:14px;height:14px;fill:currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>@doctoraclaudiatellez</a></div></div>
         <div class="contact__row"><i>✉️</i><div><strong>Correo</strong><a href="mailto:hola@draclaudiatellez.com">hola@draclaudiatellez.com</a></div></div>
         <div class="contact__row"><i>🕑</i><div><strong>Horario</strong><p>Lunes a viernes 9:00 a.m. – 5:00 p.m.<br>Sábados 9:00 a.m. – 1:00 p.m.<br>Domingos cerrado</p></div></div>
       </div>
 
       <div class="btn-row" style="margin-top:32px">
-        <a class="btn btn--wa" href="https://wa.me/573122980995?text=Hola%2C%20quiero%20agendar%20una%20valoraci%C3%B3n%20con%20la%20Dra.%20Claudia%20T%C3%A9llez" target="_blank" rel="noopener">Escribir por WhatsApp</a>
+        <a class="btn btn--wa" href="https://wa.me/573166908934?text=Hola%2C%20quiero%20agendar%20una%20valoraci%C3%B3n%20con%20la%20Dra.%20Claudia%20T%C3%A9llez" target="_blank" rel="noopener">Escribir por WhatsApp</a>
         <a class="btn btn--ghost" href="#diagnostico">Hacer el diagnóstico</a>
       </div>
     </div>
 
     <div class="reveal">
       <div class="map">
-        <!-- TODO: reemplaza el iframe por el mapa exacto del consultorio (Google Maps > Compartir > Insertar) -->
-        <iframe title="Ubicación del consultorio de la Dra. Claudia Téllez en Bogotá" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen
-          src="https://www.google.com/maps?q=place_id:ChIJ49UoMxtZP44R3V332AYLrx8&output=embed"></iframe>
+        <iframe title="Ubicación del consultorio de la Dra. Claudia Téllez en Usaquén, Bogotá" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen
+          src="https://maps.google.com/maps?q=Av.%20Cra%2019%20%23108-45,%20Bogot%C3%A1,%20Colombia&t=&z=16&ie=UTF8&iwloc=&output=embed"></iframe>
       </div>
     </div>
   </div>
@@ -1188,7 +1244,7 @@ p{margin:0 0 1em;color:var(--body)}
         <ul>
           <li>Av. Cra 19 # 108-45, Usaquén</li>
           <li>Bogotá D.C., Colombia</li>
-          <li><a href="https://wa.me/573122980995" target="_blank" rel="noopener">+57 312 298 0995</a></li>
+          <li><a href="https://wa.me/573166908934" target="_blank" rel="noopener">+57 316 690 8934</a></li>
           <li><a href="mailto:hola@draclaudiatellez.com">hola@draclaudiatellez.com</a></li>
           <li>
             <a href="https://www.instagram.com/doctoraclaudiatellez/" target="_blank" rel="noopener" class="footer__ig" aria-label="Instagram @doctoraclaudiatellez">
@@ -1222,7 +1278,7 @@ p{margin:0 0 1em;color:var(--body)}
     </div>
     <div class="legal-modal-body">
       <h4>1. Identificación del Responsable</h4>
-      <p>El portal web y sus canales digitales oficiales son operados por la <strong>Dra. Claudia Téllez · Centro de Rejuvenecimiento Integral &amp; Bienestar</strong>, con sede física en la <strong>Av. Cra 19 # 108-45, Usaquén, Bogotá D.C., Colombia</strong>. Correo electrónico de contacto: <a href="mailto:hola@draclaudiatellez.com" style="color:var(--rose)">hola@draclaudiatellez.com</a> | Canal de atención telefónica y WhatsApp: <a href="https://wa.me/573122980995" target="_blank" rel="noopener" style="color:var(--rose)">+57 312 298 0995</a>.</p>
+      <p>El portal web y sus canales digitales oficiales son operados por la <strong>Dra. Claudia Téllez · Centro de Rejuvenecimiento Integral &amp; Bienestar</strong>, con sede física en la <strong>Av. Cra 19 # 108-45, Usaquén, Bogotá D.C., Colombia</strong>. Correo electrónico de contacto: <a href="mailto:hola@draclaudiatellez.com" style="color:var(--rose)">hola@draclaudiatellez.com</a> | Canal de atención telefónica y WhatsApp: <a href="https://wa.me/573166908934" target="_blank" rel="noopener" style="color:var(--rose)">+57 316 690 8934</a>.</p>
 
       <h4>2. Ámbito y Compromiso Ético</h4>
       <p>Nos comprometemos a salvaguardar rigurosamente la privacidad e intimidad de nuestros pacientes y visitantes. Este documento informa con total transparencia cómo se recopilan, custodian y protegen los datos personales cuando navegas por nuestro sitio web, interactúas con nuestra herramienta de diagnóstico preliminar o solicitas información por nuestros canales de mensajería.</p>
@@ -1350,16 +1406,16 @@ p{margin:0 0 1em;color:var(--body)}
 </div>
 
 <!-- ==================== FLOTANTES ==================== -->
-<a class="wa-float" href="https://wa.me/573122980995?text=Hola%2C%20vengo%20de%20la%20p%C3%A1gina%20web%20y%20quiero%20informaci%C3%B3n" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
+<a class="wa-float" href="https://wa.me/573166908934?text=Hola%2C%20vengo%20de%20la%20p%C3%A1gina%20web%20y%20quiero%20informaci%C3%B3n" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
   <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.79-1.47-1.76-1.65-2.05-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.6-.92-2.2-.24-.58-.49-.5-.67-.5h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.01-1.04 2.47s1.06 2.86 1.21 3.06c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.75-.71 2-1.4.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35M12.05 21.8h-.02c-1.75 0-3.48-.47-4.99-1.36l-.36-.21-3.7.97.99-3.61-.23-.37a9.8 9.8 0 0 1-1.5-5.23c0-5.45 4.44-9.88 9.9-9.88 2.64 0 5.13 1.03 6.99 2.9a9.82 9.82 0 0 1 2.9 6.99c0 5.45-4.44 9.8-9.98 9.8M20.52 3.45A11.77 11.77 0 0 0 12.05 0C5.5 0 .16 5.33.16 11.89c0 2.09.55 4.14 1.59 5.94L.06 24l6.33-1.66a11.88 11.88 0 0 0 5.66 1.44h.01c6.55 0 11.89-5.33 11.89-11.89 0-3.18-1.24-6.16-3.49-8.41"/></svg>
 </a>
 
 <div class="mobile-cta" id="mobileCta">
-  <a class="btn btn--wa" href="https://wa.me/573122980995?text=Hola%2C%20vengo%20de%20la%20p%C3%A1gina%20web%20y%20quiero%20informaci%C3%B3n" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
+  <a class="btn btn--wa" href="https://wa.me/573166908934?text=Hola%2C%20vengo%20de%20la%20p%C3%A1gina%20web%20y%20quiero%20informaci%C3%B3n" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
     <svg viewBox="0 0 24 24" aria-hidden="true" style="width:16px;height:16px;fill:currentColor;flex-shrink:0"><path d="M17.47 14.38c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.79-1.47-1.76-1.65-2.05-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.6-.92-2.2-.24-.58-.49-.5-.67-.5h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.01-1.04 2.47s1.06 2.86 1.21 3.06c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.75-.71 2-1.4.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35M12.05 21.8h-.02c-1.75 0-3.48-.47-4.99-1.36l-.36-.21-3.7.97.99-3.61-.23-.37a9.8 9.8 0 0 1-1.5-5.23c0-5.45 4.44-9.88 9.9-9.88 2.64 0 5.13 1.03 6.99 2.9a9.82 9.82 0 0 1 2.9 6.99c0 5.45-4.44 9.8-9.98 9.8M20.52 3.45A11.77 11.77 0 0 0 12.05 0C5.5 0 .16 5.33.16 11.89c0 2.09.55 4.14 1.59 5.94L.06 24l6.33-1.66a11.88 11.88 0 0 0 5.66 1.44h.01c6.55 0 11.89-5.33 11.89-11.89 0-3.18-1.24-6.16-3.49-8.41"/></svg>
     WhatsApp
   </a>
-  <a class="btn btn--primary" href="#diagnostico">Diagnóstico gratis</a>
+  <a class="btn btn--primary" href="#diagnostico">Valoración médica</a>
 </div>
 
 <!-- ==================== DATOS ESTRUCTURADOS (SEO) ==================== -->
@@ -1452,7 +1508,7 @@ p{margin:0 0 1em;color:var(--body)}
    CONFIGURACIÓN GLOBAL  —  TODO: cambia estos valores
    ========================================================================== */
 var CONFIG = {
-  whatsapp: '573122980995',              // número en formato internacional SIN + ni espacios
+  whatsapp: '573166908934',              // número en formato internacional SIN + ni espacios
   nombreClinica: 'Dra. Claudia Téllez',
   // Si usas Meta Pixel / GA4, los eventos se disparan solos (ver trackEvent abajo)
   trackear: true
@@ -1591,9 +1647,9 @@ var MODULOS = [
       {n:'Protocolo post operatorio', d:'Plan de sesiones programadas desde el día siguiente a la cirugía: control de edema, fibrosis y seguimiento clínico.'},
       {n:'Masaje de drenaje linfático', d:'Técnica manual que moviliza el líquido acumulado, reduce la inflamación y acelera la recuperación.'},
       {n:'Masaje terapéutico', d:'Liberación de tensión muscular y trabajo sobre zonas de fibrosis post quirúrgica.'},
-      {n:'Ultrasonido / radiofrecuencia', d:'TODO: confirmar equipos y protocolos disponibles.'},
-      {n:'Cámara hiperbárica', d:'TODO: confirmar si se ofrece o se deriva a un aliado.'},
-      {n:'Control médico post operatorio', d:'TODO: confirmar número de controles incluidos en cada cirugía.'}
+      {n:'Ultrasonido / radiofrecuencia', d:'Terapias postoperatorias aplicadas en sede propia o con aliados clínicos según la evolución de cada paciente.'},
+      {n:'Cámara hiperbárica', d:'Sesiones de oxigenación hiperbárica coordinadas con centros aliados para acelerar la cicatrización.'},
+      {n:'Control médico post operatorio', d:'Controles clínicos programados según el tipo de cirugía realizada para proteger tu recuperación.'}
     ]
   },
   {
@@ -1634,208 +1690,64 @@ var MODULOS = [
    el mismo encuadre, la misma distancia y la misma luz. Si no, la comparación
    no es honesta y se nota. */
 var CASOS = [
-  /* --- ROSTRO: Armonización facial --- */
+  /* Selección curada de 6 casos clínicos representativos (con consentimiento médico) */
   {
     cat:'rostro',
-    titulo:'Armonización Facial Femenina (Frontal)',
+    titulo:'Armonización Facial Femenina',
     sub:'Full Face · Ácido hialurónico y toxina botulínica',
     antes:  'https://draclaudiatellez.com/wp-content/uploads/2026/10/caso-armonizacion-facial-femenina-frontal-antes.webp',
     despues:'https://draclaudiatellez.com/wp-content/uploads/2026/10/caso-armonizacion-facial-femenina-frontal-despues.webp',
     full:   'https://draclaudiatellez.com/wp-content/uploads/2026/10/caso-armonizacion-facial-femenina-frontal.webp',
-    ratio:'1/2', pos:'50% 50%'
-  },
-  {
-    cat:'rostro',
-    titulo:'Armonización Facial Femenina (Perfil 3/4)',
-    sub:'Definición de contorno mandibular y mentón',
-    antes:  'https://draclaudiatellez.com/wp-content/uploads/2026/10/caso-armonizacion-facial-femenina-perfil-3-4-antes.webp',
-    despues:'https://draclaudiatellez.com/wp-content/uploads/2026/10/caso-armonizacion-facial-femenina-perfil-3-4-despues.webp',
-    full:   'https://draclaudiatellez.com/wp-content/uploads/2026/10/caso-armonizacion-facial-femenina-perfil-3-4.webp',
-    ratio:'1/2', pos:'50% 50%'
-  },
-  {
-    cat:'rostro',
-    titulo:'Armonización Facial Masculina',
-    sub:'Estructuración facial y tercio inferior · Frontal',
-    antes:  'https://draclaudiatellez.com/wp-content/uploads/2026/10/caso-armonizacion-facial-masculina-frontal-antes.webp',
-    despues:'https://draclaudiatellez.com/wp-content/uploads/2026/10/caso-armonizacion-facial-masculina-frontal-despues.webp',
-    full:   'https://draclaudiatellez.com/wp-content/uploads/2026/10/caso-armonizacion-facial-masculina-frontal.webp',
-    ratio:'1/2', pos:'50% 50%'
-  },
-  {
-    cat:'rostro',
-    titulo:'Perfilamiento Mandibular Masculino',
-    sub:'Ángulo mandibular y mentón · Perfil 3/4',
-    antes:  'https://draclaudiatellez.com/wp-content/uploads/2026/10/caso-perfilamiento-mandibular-masculino-perfil-3-4-antes.webp',
-    despues:'https://draclaudiatellez.com/wp-content/uploads/2026/10/caso-perfilamiento-mandibular-masculino-perfil-3-4-despues.webp',
-    full:   'https://draclaudiatellez.com/wp-content/uploads/2026/10/caso-perfilamiento-mandibular-masculino-perfil-3-4.webp',
-    ratio:'1/2', pos:'50% 50%'
-  },
-  {
-    cat:'rostro',
-    titulo:'Perfilamiento Mandibular Masculino',
-    sub:'Armonización y simetría de tercio inferior · Frontal',
-    antes:  'https://draclaudiatellez.com/wp-content/uploads/2026/10/caso-perfilamiento-mandibular-masculino-frontal-antes.webp',
-    despues:'https://draclaudiatellez.com/wp-content/uploads/2026/10/caso-perfilamiento-mandibular-masculino-frontal-despues.webp',
-    full:   'https://draclaudiatellez.com/wp-content/uploads/2026/10/caso-perfilamiento-mandibular-masculino-frontal.webp',
-    ratio:'1/2', pos:'50% 50%'
-  },
-
-  /* --- ROSTRO: Lifting facial quirúrgico --- */
-  {
-    cat:'rostro',
-    titulo:'Lifting Facial Quirúrgico',
-    sub:'Rejuvenecimiento integral y reposicionamiento tisular · Caso 01',
-    antes:  'https://draclaudiatellez.com/wp-content/uploads/2026/10/caso-lifting-facial-caso-01-frontal-antes.webp',
-    despues:'https://draclaudiatellez.com/wp-content/uploads/2026/10/caso-lifting-facial-caso-01-frontal-despues.webp',
-    full:   'https://draclaudiatellez.com/wp-content/uploads/2026/10/caso-lifting-facial-caso-01-frontal.webp',
-    ratio:'1/2', pos:'50% 50%'
+    ratio:'4/5', pos:'50% 50%'
   },
   {
     cat:'rostro',
     titulo:'Lifting Cervicofacial y Cuello',
-    sub:'Tensión muscular cervical y definición mandibular · Caso 02 Frontal',
-    antes:  'https://draclaudiatellez.com/wp-content/uploads/2026/10/caso-lifting-cervicofacial-caso-02-frontal-antes.webp',
-    despues:'https://draclaudiatellez.com/wp-content/uploads/2026/10/caso-lifting-cervicofacial-caso-02-frontal-despues.webp',
-    full:   'https://draclaudiatellez.com/wp-content/uploads/2026/10/caso-lifting-cervicofacial-caso-02-frontal.webp',
-    ratio:'1/2', pos:'50% 50%'
-  },
-  {
-    cat:'rostro',
-    titulo:'Lifting Cervicofacial y Cuello',
-    sub:'Definición de ángulo cervicomental y cuello · Caso 02 Perfil 3/4',
+    sub:'Definición mandibular y reposicionamiento cervical',
     antes:  'https://draclaudiatellez.com/wp-content/uploads/2026/10/caso-lifting-cervicofacial-caso-02-perfil-3-4-antes.webp',
     despues:'https://draclaudiatellez.com/wp-content/uploads/2026/10/caso-lifting-cervicofacial-caso-02-perfil-3-4-despues.webp',
     full:   'https://draclaudiatellez.com/wp-content/uploads/2026/10/caso-lifting-cervicofacial-caso-02-perfil-3-4.webp',
-    ratio:'1/2', pos:'50% 50%'
+    ratio:'4/5', pos:'50% 50%'
   },
-
-  /* --- MIRADA: Blefaroplastia --- */
   {
     cat:'mirada',
     titulo:'Blefaroplastia Inferior',
-    sub:'Eliminación de bolsas palpebrales y rejuvenecimiento · Frontal',
+    sub:'Corrección de bolsas palpebrales · Mirada descansada',
     antes:  'https://draclaudiatellez.com/wp-content/uploads/2026/10/caso-blefaroplastia-mirada-frontal-antes.webp',
     despues:'https://draclaudiatellez.com/wp-content/uploads/2026/10/caso-blefaroplastia-mirada-frontal-despues.webp',
     full:   'https://draclaudiatellez.com/wp-content/uploads/2026/10/caso-blefaroplastia-mirada-frontal.webp',
-    ratio:'1/2', pos:'50% 50%'
-  },
-  {
-    cat:'mirada',
-    titulo:'Blefaroplastia Inferior',
-    sub:'Corrección de bolsas y transición párpado-mejilla · Perfil 3/4',
-    antes:  'https://draclaudiatellez.com/wp-content/uploads/2026/10/caso-blefaroplastia-mirada-perfil-3-4-antes.webp',
-    despues:'https://draclaudiatellez.com/wp-content/uploads/2026/10/caso-blefaroplastia-mirada-perfil-3-4-despues.webp',
-    full:   'https://draclaudiatellez.com/wp-content/uploads/2026/10/caso-blefaroplastia-mirada-perfil-3-4.webp',
-    ratio:'1/2', pos:'50% 50%'
-  },
-
-  /* --- CUERPO: Lipofat Hombre --- */
-  {
-    cat:'cuerpo',
-    titulo:'Lipofat Masculina HD',
-    sub:'Marcación abdominal y definición de torso masculino · Frontal',
-    antes:  'https://draclaudiatellez.com/wp-content/uploads/2026/10/caso-lipofat-masculina-hd-frontal-antes.webp',
-    despues:'https://draclaudiatellez.com/wp-content/uploads/2026/10/caso-lipofat-masculina-hd-frontal-despues.webp',
-    full:   'https://draclaudiatellez.com/wp-content/uploads/2026/10/caso-lipofat-masculina-hd-frontal.webp',
-    ratio:'1/2', pos:'50% 50%'
+    ratio:'4/5', pos:'50% 50%'
   },
   {
     cat:'cuerpo',
-    titulo:'Lipofat Masculina HD',
-    sub:'Retracción cutánea y contorno atlético lateral · Perfil 3/4',
-    antes:  'https://draclaudiatellez.com/wp-content/uploads/2026/10/caso-lipofat-masculina-hd-perfil-3-4-antes.webp',
-    despues:'https://draclaudiatellez.com/wp-content/uploads/2026/10/caso-lipofat-masculina-hd-perfil-3-4-despues.webp',
-    full:   'https://draclaudiatellez.com/wp-content/uploads/2026/10/caso-lipofat-masculina-hd-perfil-3-4.webp',
-    ratio:'1/2', pos:'50% 50%'
-  },
-
-  /* --- CUERPO: Procedimientos corporales femeninos --- */
-  {
-    cat:'cuerpo',
+    sensitive:true,
     titulo:'Lipoabdominoplastia',
     sub:'Abdominoplastia + lipoescultura · Resultado postoperatorio',
     antes:  'https://draclaudiatellez.com/wp-content/uploads/2026/10/caso-02-lipoabdominoplastia-frontal-abdomen-antes.webp',
     despues:'https://draclaudiatellez.com/wp-content/uploads/2026/10/caso-02-lipoabdominoplastia-frontal-abdomen-despues.webp',
     full:   'https://draclaudiatellez.com/wp-content/uploads/2026/10/caso-02-lipoabdominoplastia-frontal-abdomen.webp',
-    ratio:'1/2', pos:'50% 50%'
-  },
-  {
-    cat:'senos',
-    titulo:'Pexia mamaria y corrección abdominal',
-    sub:'Mastopexia + contorno corporal · Caso 02',
-    antes:  'https://draclaudiatellez.com/wp-content/uploads/2026/10/caso-02-pexia-mamaria-frontal-antes.webp',
-    despues:'https://draclaudiatellez.com/wp-content/uploads/2026/10/caso-02-pexia-mamaria-frontal-despues.webp',
-    full:   'https://draclaudiatellez.com/wp-content/uploads/2026/10/caso-02-pexia-mamaria-y-abdominoplastia-frontal.webp',
-    ratio:'1/2', pos:'50% 50%'
+    ratio:'4/5', pos:'50% 50%'
   },
   {
     cat:'cuerpo',
-    titulo:'Lipoescultura HD y marcación',
-    sub:'Definición anatómica abdominal · Caso 03',
-    antes:  'https://draclaudiatellez.com/wp-content/uploads/2026/10/caso-03-lipoescultura-hd-frontal-abdomen-antes.webp',
-    despues:'https://draclaudiatellez.com/wp-content/uploads/2026/10/caso-03-lipoescultura-hd-frontal-abdomen-despues.webp',
-    full:   'https://draclaudiatellez.com/wp-content/uploads/2026/10/caso-03-lipoescultura-hd-frontal-abdomen.webp',
-    ratio:'1/2', pos:'50% 50%'
+    sensitive:true,
+    titulo:'Lipoescultura HD Masculina',
+    sub:'Marcación abdominal y definición de torso atlético',
+    antes:  'https://draclaudiatellez.com/wp-content/uploads/2026/10/caso-lipofat-masculina-hd-frontal-antes.webp',
+    despues:'https://draclaudiatellez.com/wp-content/uploads/2026/10/caso-lipofat-masculina-hd-frontal-despues.webp',
+    full:   'https://draclaudiatellez.com/wp-content/uploads/2026/10/caso-lipofat-masculina-hd-frontal.webp',
+    ratio:'4/5', pos:'50% 50%'
   },
   {
     cat:'senos',
+    sensitive:true,
     titulo:'Mamoplastia y Lipoescultura',
-    sub:'Aumento mamario y definición de cintura · Caso 01',
+    sub:'Aumento mamario y definición de cintura',
     antes:  'https://draclaudiatellez.com/wp-content/uploads/2026/10/caso-01-lipoescultura-y-senos-frontal-antes.webp',
     despues:'https://draclaudiatellez.com/wp-content/uploads/2026/10/caso-01-lipoescultura-y-senos-frontal-despues.webp',
     full:   'https://draclaudiatellez.com/wp-content/uploads/2026/10/caso-01-lipoescultura-y-senos-frontal.webp',
-    ratio:'1/2', pos:'50% 50%'
-  },
-  {
-    cat:'cuerpo',
-    titulo:'Lipoescultura 360 y Glúteos',
-    sub:'Definición posterior y lipotransferencia · Caso 03',
-    antes:  'https://draclaudiatellez.com/wp-content/uploads/2026/10/caso-03-lipoescultura-hd-espalda-gluteos-antes.webp',
-    despues:'https://draclaudiatellez.com/wp-content/uploads/2026/10/caso-03-lipoescultura-hd-espalda-gluteos-despues.webp',
-    full:   'https://draclaudiatellez.com/wp-content/uploads/2026/10/caso-03-lipoescultura-hd-espalda-gluteos.webp',
-    ratio:'1/2', pos:'50% 50%'
-  },
-  {
-    cat:'cuerpo',
-    titulo:'Lipoabdominoplastia (Perfil lateral)',
-    sub:'Eliminación de faldón y proyección de perfil · Caso 02',
-    antes:  'https://draclaudiatellez.com/wp-content/uploads/2026/10/caso-02-lipoabdominoplastia-perfil-lateral-antes.webp',
-    despues:'https://draclaudiatellez.com/wp-content/uploads/2026/10/caso-02-lipoabdominoplastia-perfil-lateral-despues.webp',
-    full:   'https://draclaudiatellez.com/wp-content/uploads/2026/10/caso-02-lipoabdominoplastia-perfil-lateral.webp',
-    ratio:'1/2', pos:'50% 50%'
-  },
-  {
-    cat:'cuerpo',
-    titulo:'Lipoabdominoplastia (Espalda)',
-    sub:'Retiro de pliegues dorsales y cintura · Caso 02',
-    antes:  'https://draclaudiatellez.com/wp-content/uploads/2026/10/caso-02-lipoabdominoplastia-espalda-gluteos-antes.webp',
-    despues:'https://draclaudiatellez.com/wp-content/uploads/2026/10/caso-02-lipoabdominoplastia-espalda-gluteos-despues.webp',
-    full:   'https://draclaudiatellez.com/wp-content/uploads/2026/10/caso-02-lipoabdominoplastia-espalda-gluteos.webp',
-    ratio:'1/2', pos:'50% 50%'
-  },
-  {
-    cat:'cuerpo',
-    titulo:'Lipoescultura HD (Silueta 3/4)',
-    sub:'Proyección anatómica y perfil · Caso 03',
-    antes:  'https://draclaudiatellez.com/wp-content/uploads/2026/10/caso-03-lipoescultura-hd-perfil-silueta-antes.webp',
-    despues:'https://draclaudiatellez.com/wp-content/uploads/2026/10/caso-03-lipoescultura-hd-perfil-silueta-despues.webp',
-    full:   'https://draclaudiatellez.com/wp-content/uploads/2026/10/caso-03-lipoescultura-hd-perfil-silueta.webp',
-    ratio:'1/2', pos:'50% 50%'
-  },
-  {
-    cat:'cuerpo',
-    titulo:'Lipoescultura Espalda y Glúteos',
-    sub:'Moldeamiento posterior y cintura · Caso 01',
-    antes:  'https://draclaudiatellez.com/wp-content/uploads/2026/10/caso-01-lipoescultura-espalda-gluteos-antes.webp',
-    despues:'https://draclaudiatellez.com/wp-content/uploads/2026/10/caso-01-lipoescultura-espalda-gluteos-despues.webp',
-    full:   'https://draclaudiatellez.com/wp-content/uploads/2026/10/caso-01-lipoescultura-espalda-gluteos.webp',
-    ratio:'1/2', pos:'50% 50%'
-  },
-
-  /* --- PIEL: Protocolo dermatológico (Oculto temporalmente hasta recibir fotografías de antes y después) ---
-  {cat:'piel',    titulo:'Piel de porcelana', sub:'Protocolo dermoaclarante · 6 sesiones'}
-  */
+    ratio:'4/5', pos:'50% 50%'
+  }
 ];
 var CATEGORIAS = [
   {id:'todos', nombre:'Todos'},
@@ -1851,17 +1763,17 @@ var CATEGORIAS = [
    ========================================================================== */
 var FAQS = [
   {q:'¿La primera valoración tiene costo?',
-   a:'Sí, la primera valoración médica presencial tiene un costo de $50.000 COP. Es una consulta especializada con la Dra. Claudia Téllez en la que se evalúa tu caso de forma individual, se resuelven todas tus inquietudes y se diseña tu plan de tratamiento personalizado.'},
+   a:'Sí. La valoración médica para cirugía plástica tiene un valor de $100.000 COP y para medicina estética e inyectables $50.000 COP. Ambos valores son 100% abonables al procedimiento elegido.'},
   {q:'¿Cuánto cuesta un procedimiento?',
-   a:'El costo depende de la técnica, el número de zonas y el producto utilizado. Por eso no publicamos listas de precios: en la valoración recibes una cotización escrita, cerrada y sin sorpresas.'},
+   a:'El costo depende de la técnica, el número de zonas y el producto utilizado. En la valoración recibes una cotización escrita, cerrada y sin sorpresas.'},
   {q:'¿Los procedimientos duelen?',
-   a:'Los tratamientos inyectables se realizan con anestesia tópica y productos que ya incluyen anestésico; la mayoría de pacientes los describe como molestia leve. Los procedimientos quirúrgicos se realizan bajo sedación o anestesia general con anestesiólogo presente.'},
+   a:'Los tratamientos inyectables se realizan con anestesia tópica y productos que ya incluyen anestésico; la mayoría de pacientes los describe como molestia leve. Los procedimientos quirúrgicos se realizan en clínica quirúrgica certificada en Bogotá bajo sedación o anestesia general con anestesiólogo presente.'},
   {q:'¿Cuánto tiempo de incapacidad necesito?',
-   a:'Los inyectables no requieren incapacidad: puedes volver a tus actividades el mismo día. En cirugía, el tiempo varía entre 7 y 21 días según el procedimiento; en la valoración te entregamos el cronograma exacto.'},
+   a:'Los inyectables no requieren incapacidad: puedes volver a tus actividades el mismo día. En cirugía, el tiempo varía entre 7 y 21 días según el procedimiento (para pacientes de Houston o España recomendamos una estadía de 10 a 15 días en Bogotá); en la valoración te entregamos el cronograma exacto.'},
   {q:'¿Ofrecen financiación o formas de pago?',
-   a:'Sí, ofrecemos diversas facilidades de pago y opciones de financiación. Aceptamos todas las tarjetas de crédito y contamos con financiación a cuotas a través de Addi, además de transferencias bancarias y efectivo.'},
+   a:'Sí, ofrecemos diversas facilidades de pago y opciones de financiación. Aceptamos todas las tarjetas de crédito, transferencias bancarias, link de pago Wompi y financiación a cuotas a través de Addi.'},
   {q:'¿Atienden pacientes de otras ciudades o del exterior?',
-   a:'TODO: confirmar. Si aplica, aquí conviene describir el proceso: valoración virtual, agenda concentrada, acompañamiento post operatorio y recomendaciones de hospedaje.'},
+   a:'Sí. Atendemos pacientes de todo Colombia, Houston (EE. UU.) y España mediante valoración médica virtual previa, agenda quirúrgica concentrada en clínica certificada en Bogotá, uso de faja y seguimiento postoperatorio antes de tu vuelo de regreso.'},
   {q:'¿Qué diferencia a este centro de otros?',
    a:'El enfoque integral. La Dra. Téllez combina medicina estética con terapias alternativas y farmacología vegetal, así que el plan no termina en el procedimiento: incluye recuperación, sostenimiento y salud metabólica.'},
   {q:'¿Cuánto duran los resultados?',
@@ -2132,11 +2044,12 @@ window.addEventListener('scroll', function(){
     var fbCmp = ' onerror="if(!this.dataset.fb){this.dataset.fb=1;this.src=\'imagenes_web_hostinger/02_antes_y_despues_slider/\'+this.src.split(\'/\').pop()}"';
 
     card.innerHTML =
-      '<div class="cmp" style="' + estiloCmp + '" tabindex="0" role="slider"'
+      '<div class="cmp' + (c.sensitive ? ' is-locked' : '') + '" style="' + estiloCmp + '" tabindex="0" role="slider"'
       +   ' aria-label="Comparador antes y después: ' + c.titulo + '"'
       +   ' aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">'
       +   '<img class="cmp__img cmp__before" src="' + srcAntes + '"' + estiloImg + fbCmp + ' alt="Antes del procedimiento: ' + c.titulo + '" loading="lazy" width="800" height="1000">'
       +   '<img class="cmp__img cmp__after"  src="' + srcDespues + '"' + estiloImg + fbCmp + ' alt="Después del procedimiento: ' + c.titulo + '" loading="lazy" width="800" height="1000">'
+      +   (c.sensitive ? '<div class="cmp__consent"><span class="cmp__consent-badge">Contenido clínico</span><p>Fotografía médica corporal con consentimiento informado. Confirma para visualizar.</p><button type="button" class="cmp__consent-btn">Ver caso clínico</button></div>' : '')
       +   '<span class="cmp__tag cmp__tag--before">Antes</span>'
       +   '<span class="cmp__tag cmp__tag--after">Después</span>'
       +   '<span class="cmp__hint">↔ Arrastra la barra</span>'
@@ -2147,6 +2060,13 @@ window.addEventListener('scroll', function(){
       + '<div class="ba__meta"><h3>' + c.titulo + '</h3><p>' + c.sub + '</p>'
       + (c.full ? '<a href="' + c.full + '" target="_blank" rel="noopener" class="ba__full-link" onclick="if(window.location.protocol===\'file:\'){this.href=\'imagenes_web_hostinger/01_antes_y_despues_completos/\'+this.href.split(\'/\').pop()}">Ver ficha con certificación clínica &rarr;</a>' : '')
       + '</div>';
+    if(c.sensitive){
+      var cBtn = card.querySelector('.cmp__consent-btn');
+      if(cBtn) cBtn.addEventListener('click', function(ev){
+        ev.stopPropagation();
+        card.querySelector('.cmp').classList.remove('is-locked');
+      });
+    }
     grid.appendChild(card);
   });
 
