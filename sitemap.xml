@@ -122,4 +122,58 @@
     <xhtml:link rel="alternate" hreflang="es-CO" href="https://draclaudiatellez.com/lipoescultura-en-bogota/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://draclaudiatellez.com/lipoescultura-en-bogota/"/>
   </url>
+  <url>
+    <loc>https://draclaudiatellez.com/mamoplastia-de-aumento-en-bogota/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="es-CO" href="https://draclaudiatellez.com/mamoplastia-de-aumento-en-bogota/"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://draclaudiatellez.com/us/breast-augmentation-colombia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://draclaudiatellez.com/mamoplastia-de-aumento-en-bogota/"/>
+  </url>
+  <url>
+    <loc>https://draclaudiatellez.com/us/breast-augmentation-colombia/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://draclaudiatellez.com/us/breast-augmentation-colombia/"/>
+    <xhtml:link rel="alternate" hreflang="es-CO" href="https://draclaudiatellez.com/mamoplastia-de-aumento-en-bogota/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://draclaudiatellez.com/mamoplastia-de-aumento-en-bogota/"/>
+  </url>
+  <url>
+    <loc>https://draclaudiatellez.com/lifting-facial-en-bogota/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="es-CO" href="https://draclaudiatellez.com/lifting-facial-en-bogota/"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://draclaudiatellez.com/us/facelift-colombia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://draclaudiatellez.com/lifting-facial-en-bogota/"/>
+  </url>
+  <url>
+    <loc>https://draclaudiatellez.com/us/facelift-colombia/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://draclaudiatellez.com/us/facelift-colombia/"/>
+    <xhtml:link rel="alternate" hreflang="es-CO" href="https://draclaudiatellez.com/lifting-facial-en-bogota/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://draclaudiatellez.com/lifting-facial-en-bogota/"/>
+  </url>
+  <url>
+    <loc>https://draclaudiatellez.com/rinoplastia-en-bogota/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="es-CO" href="https://draclaudiatellez.com/rinoplastia-en-bogota/"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://draclaudiatellez.com/us/rhinoplasty-colombia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://draclaudiatellez.com/rinoplastia-en-bogota/"/>
+  </url>
+  <url>
+    <loc>https://draclaudiatellez.com/us/rhinoplasty-colombia/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://draclaudiatellez.com/us/rhinoplasty-colombia/"/>
+    <xhtml:link rel="alternate" hreflang="es-CO" href="https://draclaudiatellez.com/rinoplastia-en-bogota/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://draclaudiatellez.com/rinoplastia-en-bogota/"/>
+  </url>
 </urlset>
